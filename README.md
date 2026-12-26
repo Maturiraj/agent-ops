@@ -48,6 +48,9 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 26. 12. 2026. | Jedna sesija izrađuje jedanaest skripti za ishode, pokrivenost, poglavlja, objašnjenja, slike i snimke, bez spajanja. [Plan skripti](docs/PLAN-SKRIPTI.md) | početak alata tek uz izradu predmeta |
+| 26. 12. 2026. | Službeni izvornici čuvaju se kao obične datoteke u zasebnim privatnim repozitorijima. Ništa se iz njih ne prenosi u javne bez odluke vlasnika. | samo poveznicu i otisak (Workflow) |
+| 26. 12. 2026. | Očita pogreška u službenom ključu: službena vrijednost ostaje sačuvana i prikazana uz napomenu, a priznati odgovor određuje vlasnik za svaki takav zadatak. | — |
 | 26. 12. 2026. | Dugi razgovor sažima se automatski, a posao ostaje u istoj sesiji. Nova sesija samo za novi zadatak ili neovisnu provjeru. [Pravilo](CLAUDE.md#manje-tokena) | novu sesiju nakon 200 000 tokena (26. 12.) |
 | 26. 12. 2026. | Popisi se modelu daju kao tablica, ne kao JSON. Trošak AI profesora smanjuju gotova objašnjenja, slanje samo potrebnog odlomka i predmemoriranje, kad AI dođe na red. [Plan](docs/PLAN-FUNKCIJA.md#manji-trošak-ai-profesora) | |
 | 26. 12. 2026. | Kratki odgovor koji se ne podudara s ključem ne dobiva automatski nulu. Učenik vidi službeni odgovor i sam označi je li imao pravo, a taj se bod vodi kao samoprocjena. [Bodovanje](docs/DOGOVOR-ZAPISI.md#2-bodovanje) | puni bod ili nula za kratki odgovor |
