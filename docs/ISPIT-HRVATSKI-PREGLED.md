@@ -40,10 +40,10 @@ Bodovanje na poslužitelju za hrvatski (ispiti#18) i bod svima za poništena pit
 | Jedinstveni ispit 2025. uz esej nosi oznaku „Razina B” | ukloniti oznaku |
 | Početna dvaput nudi isti preporučeni ispit | ostaje jedna kartica |
 
-## Prijedlog
+## Odobreni smjer
 
 1. Postojeći hrvatski ispit ostaje. Mijenjaju se podaci i bodovanje, ne piše se nova aplikacija.
 2. Drugi predmeti mogu preuzeti nevidljive dijelove: spremanje i nastavak, sat, predaju, bodovanje na poslužitelju. Prikaz zadatka i izgled ostaju vlastiti.
 3. Redoslijed: potvrđeni podaci, bodovanje na poslužitelju, ispravak ključeva, rokovi 2026., povezivanje, zajednički rezultat.
 
-Prijedlog čeka vlasnikovo odobrenje.
+Vlasnik je smjer odobrio 26. 12. 2026.
