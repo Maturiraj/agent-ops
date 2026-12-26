@@ -40,6 +40,7 @@ Svaka boja ima istu ulogu u svim predmetima.
 - Crte ostaju pune ili isprekidane kao u izvorniku.
 - Boja ne smije isticati ono što se u zadatku pita.
 - Ako boja u izvorniku nosi značenje, npr. na karti ili uz indikator, zadržava se.
+- Karte i crteži s obojenim plohama ostaju na bijeloj podlozi i u tamnoj temi.
 
 ## Interaktivnost
 
@@ -50,4 +51,4 @@ Svaka boja ima istu ulogu u svim predmetima.
 5. Crtež koji se ne može podijeliti na dijelove može se samo povećati, pomicati i okretati.
 6. Interaktivnost je zajednička komponenta. Izrađuje se unaprijed na postojećim crtežima matematike, a uz precrtane crteže dodaje se nakon što prođu provjeru. [Plan](PLAN-INTERAKTIVNO.md)
 
-Prije masovne izrade vlasnik odobrava po jedan ogledni crtež svake vrste.
+Vlasnik je 26. 12. 2026. odobrio probu 12 crteža i izradu svih crteža 2020.–2026. Uspoređuje se datoteka koju vidi učenik, a crtež koji ne prođe ide na popis za pregled. Prag se ne diže.

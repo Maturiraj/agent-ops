@@ -48,6 +48,7 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 26. 12. 2026. | Odobren je izgled precrtanih crteža i izrada svih crteža iz ispita 2020.–2026., samo u privatni repozitorij. Fotografije, umjetnička djela, povijesni izvori i karikature ostaju izvorne slike, a tablice se slažu kao tablice. [Pravila crtanja](docs/PRAVILA-CRTEZA.md) | – |
 | 26. 12. 2026. | Interaktivni dijelovi izrađuju se jednom, kao zajedničke komponente za ispite i skripte. Prvo crtež i graf s klizačima, samo kao nacrti PR-ova. [Plan](docs/PLAN-INTERAKTIVNO.md) | – |
 | 26. 12. 2026. | Crteži u ispitima i skriptama su interaktivni: dodir, povećanje, pomicanje i okretanje. Boje su iste u svim predmetima. [Pravila crtanja](docs/PRAVILA-CRTEZA.md#boje) | – |
 | 26. 12. 2026. | Crteže iz službenog PDF-a precrtava skripta, identično izvorniku. Ništa se ne crta slobodno. [Pravila crtanja](docs/PRAVILA-CRTEZA.md) | ručno crtanje prema izrezu |
