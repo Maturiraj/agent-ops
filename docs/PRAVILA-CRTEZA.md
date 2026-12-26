@@ -22,4 +22,32 @@ Uzor su crteži iz matematičkog simulatora: `content/simulator/mat/` u modulu `
 5. Crtež koji koristi više podzadataka sprema se jednom.
 6. Postojeći crteži matematike prolaze istu usporedbu s izvornikom.
 
+## Boje
+
+Svaka boja ima istu ulogu u svim predmetima.
+
+| Boja | Uloga | Svijetla tema | Tamna tema |
+|---|---|---|---|
+| Osnovna | osi, obrisi i oznake | `#0f1428` | `#e8eaf2` |
+| Plava | glavni objekt | `#2459bd` | `#6ba3f5` |
+| Zelena | drugi objekt | `#17703f` | `#45d183` |
+| Crvena | sila, napon ili važna veličina iz teksta | `#b8322a` | `#f27a76` |
+| Zlatna | mjere, kutovi i smjer struje | `#8a560c` | `#e8b04a` |
+| Siva | pomoćne crte i nevidljivi bridovi | `#5d6680` | `#98a0b8` |
+| Siva za mrežu | mreža | `#d5d9e2` | `#343846` |
+| Narančasta | samo ono što je učenik odabrao | `#d9480f` | `#ff8a4c` |
+
+- Crte ostaju pune ili isprekidane kao u izvorniku.
+- Boja ne smije isticati ono što se u zadatku pita.
+- Ako boja u izvorniku nosi značenje, npr. na karti ili uz indikator, zadržava se.
+
+## Interaktivnost
+
+1. Crtež se otvara jednak izvorniku, osim boja teme. Mijenja ga tek učenik, a jedan gumb vraća početni prikaz.
+2. Učenik može dodirnuti dio crteža, povećati ga, pomicati i okretati. Isto radi mišem, tipkovnicom i gumbima.
+3. U ispitu dodir pokazuje samo naziv dijela. Naziv ne smije odavati odgovor. U skripti može otvoriti i objašnjenje.
+4. Geometrijsko tijelo okreće se u prostoru ako za njega postoji prostorni model. Početni prikaz modela mora biti jednak izvorniku. Ostali se crteži okreću u ravnini, a oznake ostaju uspravne.
+5. Crtež koji se ne može podijeliti na dijelove može se samo povećati, pomicati i okretati.
+6. Interaktivnost je zajednička komponenta i dodaje se nakon što precrtavanje prođe provjeru.
+
 Prije masovne izrade vlasnik odobrava po jedan ogledni crtež svake vrste.
