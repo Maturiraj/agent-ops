@@ -23,7 +23,8 @@ Učenik ništa od ovoga ne vidi. Dogovor određuje kako se podaci spremaju i ra�
 
 | Slučaj | Pravilo |
 |---|---|
-| izbor, kratki odgovor | puni bod ili nula |
+| izbor | puni bod ili nula |
+| kratki odgovor | kad se podudara s ključem, puni bod; kad se ne podudara, učenik vidi službeni odgovor i sam označi je li imao pravo (samoprocjena) |
 | više točnih, parovi, dopuna | kako piše u službenom ključu tog roka, ne po zajedničkoj pretpostavci |
 | broj | tolerancija i jedinica iz ključa; zarez i točka su jednaki |
 | postupak, esej | po službenim kriterijima: samoprocjena, a u Pro planu i AI prijedlog |
