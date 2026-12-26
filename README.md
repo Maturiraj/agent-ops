@@ -6,7 +6,7 @@ Jedno mjesto za pravila koja trenutačno vrijede. Svaka sesija čita ovu stranic
 
 **Samo podaci o ispitima** (od 26. 12. 2026.). Skripte, izgled, logika i kod stoje dok vlasnik ne kaže drukčije.
 
-Redoslijed: podaci → logika svakog predmeta → analiza predmeta → izgled s vlasnikom → izrada → pregled nastavnika → objava.
+Redoslijed: podaci → zajednički temelj → analiza predmeta → nacrt i izgled s vlasnikom → ogled → izrada → pregled nastavnika → objava.
 
 ## Glavno načelo
 
@@ -26,6 +26,9 @@ Hrvatski, matematika i engleski uzor su za kvalitetu i opseg funkcija, ne predlo
 
 | Dokument | Sadržaj |
 |---|---|
+| [Workflow predmeta](docs/WORKFLOW.md) | koraci, dokazi, odobrenja i gdje se što sprema |
+| [Zajednički temelj](docs/ZAJEDNICKI-TEMELJ.md) | što se dogovara jednom, prije prvog predmeta |
+| [Kartice predmeta](predmeti/README.md) | način rada, posebni koraci i stanje za svih 28 predmeta |
 | [Pravila za skripte i ispite](docs/PRAVILA-SKRIPTE-I-ISPITI.md) | izvori, sadržaj poglavlja, provjere, štednja tokena |
 | [Što je zajedničko, a što vlastito](docs/ZAJEDNICKO-I-VLASTITO.md) | granica između aplikacije i predmeta, prijedlozi po predmetu |
 | [Plan po predmetima](docs/PLAN-PO-PREDMETIMA.md) | koraci, podjela posla i predložak analize |
@@ -39,6 +42,7 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 26. 12. 2026. | Prije izrade svaki predmet ima vlastiti workflow, zajednički dijelovi su usklađeni, a svi podaci su na GitHubu. | |
 | 26. 12. 2026. | Zajedničko je ono što se tiče cijele aplikacije, a vlastito sve što se tiče predmeta. | |
 | 26. 12. 2026. | Svaki predmet ima vlastitu logiku i izgled skripte i ispita. | jedan kostur po obitelji predmeta |
 | 26. 12. 2026. | Zasad se radi samo na podacima o ispitima. | |

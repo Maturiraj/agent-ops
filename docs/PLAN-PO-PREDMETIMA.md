@@ -4,18 +4,9 @@ Vlasnikova odluka od 26. 12. 2026.: prvo svi podaci, zatim arhitektura ispita i 
 
 ## Redoslijed
 
-| Korak | Tko | Ishod |
-|---|---|---|
-| 1. Podaci | sesija za bazu i sesija za provjeru | svi rokovi, pitanja, prilozi, ključevi i bodovanje; praznine su popisane |
-| 2. Logika | sesija za ispite i sesija za skripte | popis funkcija iz hrvatskog, matematike i engleskog i nevidljivi zajednički temelj |
-| 3. Analiza predmeta | sesija predmeta | dokument prema predlošku u nastavku |
-| 4. Nacrt predmeta | sesija predmeta | vlastita logika skripte i ispita, podjela poglavlja i izgled; odobrava vlasnik |
-| 5. Izrada | sesija predmeta | ogledno poglavlje i jedan ispit, zatim ostalo u malim PR-ovima |
-| 6. Pregled | nastavnik i vlasnik | odobrenje za objavu |
+Koraci, dokazi i odobrenja su u [workflowu](WORKFLOW.md), a posebni koraci u [kartici predmeta](../predmeti/README.md). Analiza se najprije provodi na fizici. Kad vlasnik odobri njezin oblik, isti predložak dobivaju ostali predmeti.
 
-Korak 3 najprije se provodi na fizici. Kad vlasnik odobri njezin oblik, isti predložak dobivaju ostali predmeti.
-
-Do odobrenja koraka 2 i nacrta predmeta ne piše se novo gradivo ni novi kod predmeta. Dopušteni su ispravci pogrešaka, sigurnosni popravci, provjera činjenica i uvoz podataka.
+Do odobrenja zajedničkog temelja i nacrta predmeta ne piše se novo gradivo ni novi kod predmeta. Dopušteni su ispravci pogrešaka, sigurnosni popravci, provjera činjenica i uvoz podataka.
 
 ## Tko ne mijenja što
 
