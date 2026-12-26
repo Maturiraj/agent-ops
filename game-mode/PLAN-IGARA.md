@@ -22,7 +22,7 @@ Ostali predmeti dolaze kad imaju dovoljno provjerenih pitanja. Predmet bez pitan
 3. **Pogrešna pitanja se vraćaju** u istoj rundi i u načinu „Ponovi pogreške”.
 4. **Runda traje oko 5 minuta** i može se prekinuti bez gubitka.
 5. **Pristupačnost:** tipke, dodir, način bez animacije i kviz bez igre daju istu vrijednost.
-6. **Pitanja:** za objavu samo vlastita, s objašnjenjem i oznakom `approved`. Rješenja službenih ispita ne idu u klijentski kod.
+6. **Pitanja:** iz službenih ispita, za svaki predmet (Danielova odluka 26. 12. 2026.). Točan odgovor ne ide u klijentski kod ni u podatke runde: provjerava ga poslužitelj nakon odgovora. Vlastita pitanja u prvoj verziji Zračne fronte privremena su.
 7. **Bez kupovanja prednosti** i bez posuđenih likova, logotipa ili glazbe.
 
 ## Koraci (svaki je zaseban PR)

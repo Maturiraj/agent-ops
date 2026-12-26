@@ -4,7 +4,7 @@ Daniel ih je odobrio 26. 12. 2026. Svaka je zaseban zadatak i zaseban PR. Ništa
 
 | Redoslijed | Ideja | Moduli | Prvo treba |
 |---|---|---|---|
-| 1 | **Isprobaj bez računa:** kratka lekcija i pet pitanja s naslovnice | naslovnica, game | vlastita pitanja s oznakom `approved` |
+| 1 | **Isprobaj bez računa:** kratka lekcija i pet pitanja s naslovnice | naslovnica, game | provjera odgovora na poslužitelju |
 | 2 | **Pet pitanja dana:** ista za sve, jednom dnevno | game, dashboard | Zračna fronta u aplikaciji i još predmeta s pitanjima |
 | 3 | **Bodovi za ispravljenu pogrešku** | game, dashboard | jedinstven zapis pokušaja |
 | 4 | **Dvoboj preko poveznice:** ista pitanja, svatko igra kad stigne | game, server | pet pitanja dana |
@@ -12,7 +12,7 @@ Daniel ih je odobrio 26. 12. 2026. Svaka je zaseban zadatak i zaseban PR. Ništa
 
 ## Pravila
 
-- Proba bez računa koristi samo vlastita pitanja. Službeni odgovori i dalje traže prijavu i predan ispit.
+- Izvor pitanja za probu bez računa treba odlučiti: igre koriste ispitna pitanja, a službeni odgovori inače traže prijavu i predan ispit.
 - Pitanja dana i proba ne smiju čuvati osobne podatke gosta.
 - Najviše bodova nosi naknadno ispravljena pogreška. Prebrzo nasumično odgovaranje ne donosi bodove. Bodovi nikad ne mijenjaju procjenu znanja.
 - Dvoboj nema razgovor među igračima. Ime protivnika vidi se samo ako ga igrač sam podijeli.
