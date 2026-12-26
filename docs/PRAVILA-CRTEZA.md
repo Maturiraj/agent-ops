@@ -50,5 +50,6 @@ Svaka boja ima istu ulogu u svim predmetima.
 4. Geometrijsko tijelo okreće se u prostoru ako za njega postoji prostorni model. Početni prikaz modela mora biti jednak izvorniku. Ostali se crteži okreću u ravnini, a oznake ostaju uspravne.
 5. Crtež koji se ne može podijeliti na dijelove može se samo povećati, pomicati i okretati.
 6. Interaktivnost je zajednička komponenta. Izrađuje se unaprijed na postojećim crtežima matematike, a uz precrtane crteže dodaje se nakon što prođu provjeru. [Plan](PLAN-INTERAKTIVNO.md)
+7. Precrtan crtež odmah se može povećati, pomicati i okretati. Dijelovi za dodir označavaju se nakon što su svi crteži precrtani, predmet po predmet i samo gdje pomažu učenju.
 
 Vlasnik je 26. 12. 2026. odobrio probu 12 crteža i izradu svih crteža 2020.–2026. Uspoređuje se datoteka koju vidi učenik, a crtež koji ne prođe ide na popis za pregled. Prag se ne diže.
