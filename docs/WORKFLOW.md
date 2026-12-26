@@ -1,6 +1,6 @@
 # Workflow predmeta
 
-**Stanje: prijedlog.** Vrijedi kad ga vlasnik odobri i kad se upiše u tablicu odluka.
+**Odobreno 26. 12. 2026.** Posebni koraci na karticama predmeta ostaju prijedlog do odobrenja nacrta tog predmeta.
 
 Isti redoslijed vrijedi za svaki predmet, a sadržaj koraka određuje [kartica predmeta](../predmeti/README.md). Sljedeći korak počinje tek kad prethodni ima dokaz na GitHubu i, gdje piše, vlasnikovo odobrenje.
 
