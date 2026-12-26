@@ -1,4 +1,5 @@
 predmet,poglavlje,sirina,vrsta,selektor,velicina,zajednicki_uzrok
+mat-visa,p01,375,odgovor niži od 32 px,div.icp-opt,36,
 geo,g01,375,šire od zaslona,div.sec-badge,13,vjerojatno: .sec-badge (geo i hrv)
 hrv,h01,375,šire od zaslona,div.sec-badge,58,vjerojatno: .sec-badge (geo i hrv)
 hrv,h01,375,šire od zaslona,table.tbl,33,
