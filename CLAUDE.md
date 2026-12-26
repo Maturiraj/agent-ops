@@ -4,7 +4,7 @@
 
 Odluka vlasnika od 26. 12. 2026. Vrijedi za sve sesije.
 
-1. **Kraći razgovori.** Nakon oko 200 000 tokena, na kraju tekućeg koraka, sesija piše predaju do 20 redaka, a posao nastavlja nova.
+1. **Automatsko sažimanje.** Isti posao nastavlja se u istoj sesiji, a razgovor se sažima sam (`CLAUDE_CODE_AUTO_COMPACT_WINDOW=300000` u postavkama okruženja). Nova sesija otvara se samo za novi zadatak ili neovisnu provjeru. Zbog sažimanja se odluke, brojke i sljedeći korak nakon svake cjeline spremaju na GitHub, u predaju do 20 redaka.
 2. **Program prije modela.** Model čita samo ono što program ne može sam potvrditi.
 3. **Isječci umjesto cijelih stranica.** Na jednu sliku stavi više zadataka, svaki s ispisanim brojem.
 4. **Ništa se ne čita dvaput.** Rezultat čitanja pamti se po otisku PDF-a i stranici. Iznimka je namjerno drugo, slijepo čitanje radi provjere.
