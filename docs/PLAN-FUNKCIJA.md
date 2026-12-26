@@ -1,0 +1,153 @@
+# Plan funkcija aplikacije
+
+Stanje: **prijedlog**, čeka vlasnika. Temelji se na pregledu koda 21 modula 26. 12. 2026. (glavne grane). Izgleda ovdje namjerno nema: dolazi na kraju, za sve odjednom.
+
+Kako čitati: **provjereno** znači da je nalaz potvrđen u kodu drugim čitanjem. **Prema pregledu** znači da ga prije izrade treba potvrditi autor zadatka. Veličina: S do pola dana, M jedan do dva dana, L više dana rada jedne sesije. Sigurnosne pojedinosti ne pišu se u javni repozitorij.
+
+## Ukratko
+
+1. Početni ekrani skripti i ispita postoje, ali su samo popis predmeta. Učenik ne vidi gdje je stao ni što je riješio.
+2. Napredak je razasut: dio na računu, dio samo u pregledniku. Zato se brojke na raznim ekranima ne slažu. **To je prvi veliki posao, jer o njemu ovise početni ekrani, plan učenja, ploča i roditelji.**
+3. Nekoliko funkcija obećava nešto što ne radi. Takve se popravljaju ili uklanjaju prije lansiranja.
+4. Dio popravaka već čeka u otvorenim PR-ovima. Ne radimo ih ponovno.
+
+## Početni ekran skripti
+
+**Danas (provjereno):** naslov i popis objavljenih predmeta. Vidi se šest predmeta, jer se skripta bez vlastite datoteke za prijavu namjerno ne prikazuje.
+
+**Treba prikazivati, ovim redom:**
+
+| Dio | Gost | Učenik s računom |
+|---|---|---|
+| Nastavi | nema | zadnje otvoreno poglavlje i mjesto u njemu, jedan dodir |
+| Moji predmeti | svi predmeti | predmeti koje je odabrao, zatim ostali |
+| Predmet | broj poglavlja i oznaka da je prvo otvoreno | pročitano, npr. 4 od 15, i što je sljedeće |
+| Pretraga | po naslovima i temama | isto, s dodatkom prijelaza na poglavlje |
+| Predmet u izradi | ne prikazuje se | ne prikazuje se |
+
+**Popis poglavlja predmeta:** pročitano, započeto ili novo; tema i približno trajanje; veza na ispitna pitanja iz te teme kad podaci budu povezani s ishodima.
+
+## Početni ekran ispita (Discere)
+
+**Danas (provjereno):** popis predmeta, a rečenica o aktivnim predmetima upisana je ručno. **Prema pregledu:** nema zadnjeg rezultata, nastavka ni statistike; dio tog koda postoji, ali nije spojen.
+
+**Treba prikazivati, ovim redom:**
+
+| Dio | Gost | Besplatan račun | Standard i Pro |
+|---|---|---|---|
+| Nastavi započeti ispit | nema | da, s preostalim vremenom | da |
+| Zadnji rezultat | nema | ocjena, bodovi i datum | isto, uz promjenu od prošlog |
+| Predmeti | jedan otvoren ispit po predmetu | svi službeni ispiti | svi službeni ispiti |
+| Što vježbati | nema | poziv na vježbu, prva tri pitanja | najslabije teme i jedan gumb za vježbu |
+
+**Stranica predmeta:** rokovi po godinama i razini; za svaki rok novo, započeto ili riješeno s ocjenom; trajanje i dijelovi iz službenih podataka. Popis predmeta i rokova čita se iz podataka, ništa se ne upisuje ručno.
+
+**Nakon predaje:** rezultat po dijelovima, a uz svaku slabu temu izravan prijelaz na poglavlje skripte. Danas gumbi za skriptu i kalkulator u matematici ne rade ništa (provjereno).
+
+## Funkcije po područjima
+
+### Skripte
+
+| Što | Stanje | Poboljšanje | Vel. |
+|---|---|---|---|
+| Oznaka „Svladano” u vježbama hrvatskog | provjereno: nestaje kad učenik nastavi pisati | sačuvati oznaku pri svakom spremanju | S |
+| Ponuda ulomka u PDF-u na stranici hrvatskog | provjereno: traži e-poštu, a ne šalje ništa | ukloniti | S |
+| Stare cijene na stranici hrvatskog | provjereno | spojiti skripte#93 nakon provjere | S |
+| Napredak čitanja | prema pregledu: na računu samo viša matematika | jedan zapis napretka za sva poglavlja | M |
+| Kratki kvizovi | prema pregledu: rezultat se ne sprema | spremiti rezultat po poglavlju | S |
+| Bilješke i označavanje | prema pregledu: ne postoje | nakon lansiranja | M |
+| Stari preglednik hrvatskog (oko 3900 redaka) | prema pregledu: ne koristi se | potvrditi i obrisati | S |
+
+### Ispiti
+
+| Što | Stanje | Poboljšanje | Vel. |
+|---|---|---|---|
+| Hrvatski | bodovanje na poslužitelju u doradi nakon pregleda | dovršiti ispiti#18 | M |
+| Matematika | nije na zajedničkim ispitnim rutama | dovršiti ispiti#22 | L |
+| Početak i trajanje ispita | svaki predmet ima svoje rješenje | jedno zajedničko rješenje na poslužitelju | M |
+| Usporedba s drugima | prema pregledu: ne radi ni u jednom od četiri simulatora | jedan izračun iz službenih prvih predaja, od deset rezultata naviše | M |
+| Vježbanje | prema pregledu: neuspjelo spremanje se ne ponavlja | ponoviti slanje i javiti učeniku | S |
+
+### Ploča, plan učenja i kontrolni popis
+
+| Što | Stanje | Poboljšanje | Vel. |
+|---|---|---|---|
+| Spremanje novog plana | provjereno: stari se gasi prije nego što je novi spremljen, pa kvar može ostaviti učenika bez plana | sve u jednom koraku na poslužitelju | M |
+| Sati u planu | provjereno: s 10 sati tjedno i tri ili više predmeta običan tjedan dobije oko 3 sata i samo jedan predmet | rasporediti sve odabrane sate na predmete | M |
+| Plan bez tjedana | provjereno: ploča piše „Sve tjedne odradio. Bravo!” | ponuditi izradu plana | S |
+| Prilagodba tempa | prema pregledu: ponavlja se pri svakom označenom tjednu | prilagoditi jednom i pokazati što se promijenilo | M |
+| Primjeri brojki za besplatne račune | prema pregledu: izmišljene brojke iza zamućenja | jasno označen primjer ili prazno stanje | S |
+| Niz dana | prema pregledu: tri različita izračuna | jedan izračun iz zajedničkog napretka | S |
+| Odabrani predmeti | ploča, plan i popis nemaju isti odabir | dashboard#5, plan-ucenja#9 i checklist#6, zajedno | S |
+| Dnevni pojmovi | provjereno: nigdje se ne prikazuju | ukloniti iz lansiranja | S |
+
+### Igra
+
+| Što | Stanje | Poboljšanje | Vel. |
+|---|---|---|---|
+| Predmeti | samo hrvatski | game#4 i #6, tek kad su pitanja provjerena u bazi | M |
+| Jedna besplatna runda dnevno | nije u glavnoj grani | game#5 | S |
+| Provjera odgovora | drukčija nego u ispitima | isti način kao u ispitima | M |
+| Prekid veze | provjereno: poruka kaže da je pokušaj sačuvan, a ništa ga poslije ne šalje | poslati pri sljedećem otvaranju | S |
+
+### Kalkulator, prijemni i medicinar
+
+| Što | Stanje | Poboljšanje | Vel. |
+|---|---|---|---|
+| Usporedba studija | provjereno: svi mogu tri | Standard dva, Pro četiri | S |
+| Pragovi | provjereno: iz 2025. | kalkulator#6, #7, #8 i prijemni#11; uvijek pisati godinu praga | M |
+| Najmanji bodovi po dijelu prijemnog (MEF) | provjereno: upozorenje postoji samo kad se upišu dijelovi | uz ukupni postotak tražiti i dijelove | S |
+| Spremnost u medicinaru | provjereno: računa i simulator kojeg nema, pa je najviše 70 % | računati samo ono što postoji | S |
+| Atlas za Pro | rješenje starije od pravila o planovima | uskladiti s pravilima o planovima | M |
+| Termini i formule | rade | termine prije lansiranja usporediti sa službenim kalendarom | S |
+
+### Račun, obitelj i naplata
+
+| Što | Stanje | Poboljšanje | Vel. |
+|---|---|---|---|
+| Cijene na naslovnici i uvodnom ekranu | provjereno: 9,99 i 19,99 €, a Standardu se pripisuje AI | naslovnica#9 do #13 i preloader#6, #9; jedan izvor cijena | S |
+| Izvoz i brisanje računa, promjena uloge, ukidanje uvida | nije u glavnoj grani | racuni#6 do #9 | S |
+| Povezivanje roditelja | poziv poveznicom postoji; provjereno: za poziv e-poštom učenik nema gdje odgovoriti | ostaviti samo poveznicu i ukloniti drugi put | M |
+| Promjena plana | prema pregledu: nema gumba | gumb koji otvara Stripeov portal | M |
+| Neuspjela naplata | prema pregledu: korisnik ne dobije poruku | poslati poruku prije gašenja pristupa | S |
+
+### AI profesor, obavijesti i administracija
+
+| Što | Stanje | Poboljšanje | Vel. |
+|---|---|---|---|
+| Mjesečni AI iznos | provjereno: neuspjeli poziv ostavlja iznos zauzetim | osloboditi ga nakon jednog dana | S |
+| Hrvatska slova u odgovoru | provjereno: slovo se može pokvariti na prijelazu dijelova | ispravno spajanje dijelova | S |
+| Povijest razgovora | prema pregledu: nestaje nakon osvježavanja | spremati na račun, uz brisanje | M |
+| Znanje o predmetu | prema pregledu: ne koristi gradivo | odgovarati iz kataloga i skripte s navedenim izvorom (ai-profesor#12) | L |
+| AI u ispitima | dopušten i Standardu | ispiti#9 | S |
+| Osam AI agenata | prema pregledu: ne rade i ne prikazuju se | izostaviti iz lansiranja | S |
+| Sažetak e-poštom i brza poruka | provjereno: javljaju uspjeh, a ništa ne spremaju | ukloniti | S |
+| Tjedna poruka | prema pregledu: obuhvaća najviše prvih 1000 korisnika | slati u dijelovima | M |
+| Uređivanje pragova | prema pregledu: ostaje u pregledniku administratora | spremati u bazu s poviješću izmjena | M |
+
+## Redoslijed
+
+Svaka faza počinje kad je vlasnik odobri. Podaci o ispitima i dalje imaju prednost i ne čekaju ovaj plan.
+
+| Faza | Sadržaj | Ovisi o |
+|---|---|---|
+| **1. Mali kvarovi i lažna obećanja** | sve označeno S što nema otvoren PR | ničemu |
+| **2. Ono što je već napravljeno** | cijene, račun, pragovi i predmeti iz otvorenih PR-ova, po skupinama | pregledu svakog PR-a; dio traži izmjenu baze |
+| **3. Jedan napredak** | zajednički zapis čitanja, kvizova, ispita i niza dana na računu | odobrenom dogovoru za zapise i izmjeni baze |
+| **4. Ispiti** | hrvatski, zajednički početak ispita, matematika, usporedba s drugima | bazi pitanja |
+| **5. Početni ekrani i plan učenja** | nastavak, rezultati, pretraga, prijelaz s ispita na skriptu, raspored sati | fazama 3 i 4 |
+| **6. AI** | iznos, povijest, odgovori iz gradiva s izvorom | skriptama i odobrenju troška |
+| **7. Izgled** | cijela aplikacija odjednom | svemu iznad |
+
+Faze 1 i 2 mogu teći usporedno s unosom podataka jer diraju druge repozitorije. Za svaku fazu vrijedi: jedan autor po modulu, neovisan pregled za prava, naplatu i osobne podatke, provjera na 375 i 1280 px te na računu bez plana, Standard i Pro.
+
+**Štednja:** traženje i popisi idu na manji model, a svaki se nalaz potvrđuje u kodu prije izrade. U ovom su pregledu dva od važnijih nalaza bila netočna ili zastarjela, pa izrada izravno iz takvog popisa nije dopuštena.
+
+## Odluke koje trebaju vlasnika
+
+| Pitanje | Preporuka |
+|---|---|
+| Osam AI agenata | izostaviti, ostaje jedan AI profesor |
+| Dnevni pojmovi | izostaviti, ne prikazuju se nigdje |
+| Roditeljski portal | cjenik kaže samo Pro; preporuka je osnovni uvid besplatno, a tjedni izvještaji uz Pro |
+| AI objašnjenje uz pitanje | brojati ga u 150 poruka mjesečno |
