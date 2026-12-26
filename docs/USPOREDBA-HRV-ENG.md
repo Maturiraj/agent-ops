@@ -29,7 +29,8 @@ Mehaniku ispita bolje ima engleski, a prikaz pitanja i pisanje hrvatski. Sadrža
 | Nalaz | Opseg |
 |---|---|
 | U čitanju su ključne riječi teksta ispisane velikim slovima, što odaje odgovor | najmanje 109 pitanja u 26 ispita |
-| Uz pitanje stoji kratak izvadak umjesto cijelog polaznog teksta | u svim pregledanim primjerima; točan broj nakon usporedbe s bazom |
+| Uz pitanje stoji izvadak umjesto cijelog polaznog teksta | svih 70 ispita; u srednjem ispitu prikazano je oko četvrtine službenog teksta za čitanje, najviše oko 70 % |
+| Ključ se ne slaže sa službenim | 130 od 3479 uspoređenih čestica; ispravci su u nespojenim PR-ovima ispiti#14 i sadrzaj#7 |
 | Ponuđeni odgovori ispisani su dvaput, u tekstu i na gumbima | 865 od 2273 pitanja izbora |
 | Objašnjenje se u vježbanju ponavlja u dva okvira | svako provjereno pitanje |
 | Sadržaj kartice pitanja nema razmak od ruba | svi ekrani ispita |
@@ -45,4 +46,4 @@ Mehaniku ispita bolje ima engleski, a prikaz pitanja i pisanje hrvatski. Sadrža
 4. Engleski dobiva cijele polazne tekstove iz baze prije nego što postane temelj za strane jezike.
 5. Svaki jezik zadržava svoj izgled, dijelove i bodove.
 
-Prijedlog čeka vlasnikovo odobrenje.
+Udio teksta izmjeren je preklapanjem nizova od pet riječi s bazom ispita na f7bacfa; u službeni tekst ubrojene su i upute uz zadatak. Prijedlog čeka vlasnikovo odobrenje.
