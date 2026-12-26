@@ -48,6 +48,6 @@ Svaka boja ima istu ulogu u svim predmetima.
 3. U ispitu dodir pokazuje samo naziv dijela. Naziv ne smije odavati odgovor. U skripti može otvoriti i objašnjenje.
 4. Geometrijsko tijelo okreće se u prostoru ako za njega postoji prostorni model. Početni prikaz modela mora biti jednak izvorniku. Ostali se crteži okreću u ravnini, a oznake ostaju uspravne.
 5. Crtež koji se ne može podijeliti na dijelove može se samo povećati, pomicati i okretati.
-6. Interaktivnost je zajednička komponenta i dodaje se nakon što precrtavanje prođe provjeru.
+6. Interaktivnost je zajednička komponenta. Izrađuje se unaprijed na postojećim crtežima matematike, a uz precrtane crteže dodaje se nakon što prođu provjeru. [Plan](PLAN-INTERAKTIVNO.md)
 
 Prije masovne izrade vlasnik odobrava po jedan ogledni crtež svake vrste.

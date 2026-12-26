@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interaktivni crteži Maturiraj</title>
+<meta name="claude:search" content="Ogled interaktivnih crteža za ispite i skripte: graf, kocka i strujni krug koji se mogu dodirnuti, povećati, pomicati i okretati. Ispod je prijedlog boja za crteže u svijetloj i tamnoj temi. Prototip prikaza zadatka.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Fraunces:opsz,wght@9..144,650&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e11);--pod:light-dark(#fff3ea,#1b1410);--ink:light-dark(#0f1428,#e8eaf2);--siva:light-dark(#5d6680,#98a0b8);--mreza:light-dark(#d5d9e2,#343846);
+--plava:light-dark(#2459bd,#6ba3f5);--crvena:light-dark(#b8322a,#f27a76);--zelena:light-dark(#17703f,#45d183);--zlatna:light-dark(#8a560c,#e8b04a);--oda:light-dark(#d9480f,#ff8a4c);--gumb:light-dark(#c2410c,#ff8a4c);--nag:light-dark(#fff,#1a0d05)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,4vw,48px) max(5vw,16px)}.band>*{max-width:1080px;margin-inline:auto}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:650;line-height:1.08;margin:0 0 12px}h1{font-size:clamp(32px,6vw,46px)}h2{font-size:28px}
+p{margin:0 0 14px;max-width:66ch}
+.top{background:var(--pod)}
+.tabs,.alat{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 16px "DM Sans",system-ui,sans-serif;min-height:44px;min-width:44px;padding:8px 16px;border-radius:12px;border:1px solid var(--siva);background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--gumb);border-color:var(--gumb);color:var(--nag)}
+button:focus-visible,svg:focus-visible,[data-n]:focus-visible{outline:3px solid var(--oda);outline-offset:2px}
+.zad{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;margin-top:18px;align-items:center}
+.okvir{background:var(--bg);border-radius:18px;padding:10px}
+#c{display:block;width:100%;height:min(56vh,430px);touch-action:none;cursor:grab;border-radius:12px}
+#c text{font-family:Georgia,serif;font-style:italic;user-select:none;-webkit-user-select:none}
+#c [data-n]{cursor:pointer}#c .hit{stroke:transparent;stroke-width:22;fill:none}
+#c .sel .v{stroke:var(--oda)!important;stroke-width:4.5}#c .sel .f{fill:var(--oda)!important}
+#opis{font-weight:600;min-height:3em;margin:12px 0}
+.bod{color:var(--siva)}
+.boje{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 28px;margin-top:18px}
+.boje svg{display:block;width:100%;height:34px}.boje b{display:block}.boje span{color:var(--siva);font-size:15px}
+@media(max-width:720px){.zad{grid-template-columns:minmax(0,1fr)}.boje{grid-template-columns:repeat(2,minmax(0,1fr))}#c{height:46vh}}
+</style></head><body>
+<section class="band top"><h1>Isprobaj crtež</h1>
+<div class="tabs" id="tabs"></div>
+<div class="zad"><div class="okvir"><svg id="c" viewBox="0 0 400 320" role="group" aria-label="Crtež uz zadatak"></svg></div>
+<div><p id="tekst"></p><p class="bod" id="bod"></p><p id="opis" aria-live="polite"></p>
+<div class="alat"><button id="plus" aria-label="Povećaj">+</button><button id="minus" aria-label="Smanji">−</button><button id="okreni">Okreni</button><button id="vrati">Vrati na početak</button></div></div></div>
+<p class="bod" style="margin-top:16px">Dodirni dio crteža da ga istakneš. Dvama prstima povećaj, jednim pomakni; kocku jednim prstom okreći. Zadaci su primjeri, ne službeni.</p></section>
+<section class="band"><h2>Prijedlog boja</h2><p>Svaka boja ima jednu ulogu u svim predmetima. Crte ostaju pune ili isprekidane kao u službenom crtežu, a svaki dio ima i svoju oznaku, pa crtež ne ovisi samo o boji.</p><div class="boje" id="boje"></div></section>
+<script>{
+const $=i=>document.getElementById(i),c=$('c');
+let k='graf',s=1,x=0,y=0,r=0,sel=null,R=[1,0,0,0,1,0,0,0,1];
+const L=(n,a,col,w=2.4,d='')=>`<g data-n="${n}" tabindex="0" role="button" aria-label="${n}"><path class="hit" d="${a}"/><path class="v" d="${a}" fill="none" stroke="var(--${col})" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${d?`stroke-dasharray="${d}"`:''}/></g>`;
+const T=(t,a,b,col='ink',z=17)=>`<text x="${a}" y="${b}" font-size="${z}" fill="var(--${col})" text-anchor="middle" transform="rotate(${k=='kocka'?0:-r} ${a} ${b-5})">${t}</text>`;
+const P=(n,t,a,b,dx,dy,col)=>`<g data-n="${n}" tabindex="0" role="button" aria-label="${n}"><circle cx="${a}" cy="${b}" r="16" fill="transparent"/><circle class="f" cx="${a}" cy="${b}" r="4.5" fill="var(--${col})"/></g>`+T(t,a+dx,b+dy,col);
+function graf(){const X=v=>200+v*32,Y=v=>200-v*32;let g='';
+ for(let i=-5;i<=5;i++)g+=`<path d="M${X(i)} 40V296" stroke="var(--mreza)"/>`;for(let i=-3;i<=5;i++)g+=`<path d="M40 ${Y(i)}H360" stroke="var(--mreza)"/>`;
+ let p='';for(let v=-1.7;v<=3.71;v+=.05)p+=(p?'L':'M')+X(v).toFixed(1)+' '+Y(.75*(v-1)**2-1.5).toFixed(1);
+ return g+L('Os x','M36 200H368M361 195l8 5-8 5','ink',1.8)+L('Os y','M200 300V32M195 40l5-8 5 8','ink',1.8)+L('Graf funkcije f',p,'plava',2.8)+L('Pravac p','M56 152L344 80','zelena',2.4,'9 5')+T('x',372,220)+T('y',216,38)+T('f',330,66,'plava')+T('p',62,142,'zelena')+T('1',232,218,'siva',14)+T('1',188,173,'siva',14)}
+function kocka(){const o=[[-1,-1,-1],[1,-1,-1],[1,-1,1],[-1,-1,1],[-1,1,-1],[1,1,-1],[1,1,1],[-1,1,1]].map(p=>[0,3,6].map(i=>R[i]*p[0]+R[i+1]*p[1]+R[i+2]*p[2]));
+ const q=o.map(p=>[200+72*p[0]+36*p[2],168-72*p[1]-27*p[2]]),d=[-.5,-.375,-1].map((v,i)=>i==2?-1:-v),
+ F=[[0,1,2,3],[4,5,6,7],[0,1,5,4],[1,2,6,5],[2,3,7,6],[3,0,4,7]],vis=F.map(f=>{const m=[0,1,2].map(i=>f.reduce((a,j)=>a+o[j][i],0));return m[0]*d[0]+m[1]*d[1]+m[2]*d[2]>1e-6}),N='ABCDEFGH';
+ const E=[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]].map(([a,b])=>({a,b,h:!F.some((f,i)=>vis[i]&&f.includes(a)&&f.includes(b))})).sort((a,b)=>b.h-a.h);
+ const M=q.reduce((a,p)=>[a[0]+p[0]/8,a[1]+p[1]/8],[0,0]);
+ return E.map(e=>L('Brid '+N[e.a]+N[e.b],`M${q[e.a]}L${q[e.b]}`,e.h?'siva':'plava',e.h?1.6:2.6,e.h?'7 5':'')).join('')+q.map((p,i)=>{const u=p[0]-M[0],v=p[1]-M[1],l=Math.hypot(u,v)||1;return P('Vrh '+N[i],N[i],p[0],p[1],u/l*17,v/l*17+6,'ink')}).join('')}
+function krug(){return L('Vodič','M112 80H60V240H172M228 240H340V80H288M168 80H232','ink',2.4)+L('Otpornik R₁','M112 66H168V94H112Z','plava',2.6)+L('Otpornik R₂','M232 66H288V94H232Z','plava',2.6)+L('Izvor napona','M172 240H193M193 218V262M207 228V252M207 240H228','crvena',3)+T('R₁',140,54,'plava')+T('R₂',260,54,'plava')+T('U',200,290,'crvena')+L('Smjer struje I','M60 190V130M54 141l6-11 6 11','zlatna',2.8)+T('I',40,166,'zlatna')}
+const Z={graf:['Graf',graf,'Na slici su graf funkcije f i pravac p. U koliko se točaka sijeku?','1 bod'],kocka:['Kocka',kocka,'Na slici je kocka ABCDEFGH. U kakvu su položaju pravci AB i CG?','1 bod'],krug:['Strujni krug',krug,'Otpornici R₁ i R₂ spojeni su na izvor napona U. Kako su spojeni?','1 bod']};
+$('tabs').innerHTML=Object.keys(Z).map(i=>`<button data-k="${i}">${Z[i][0]}</button>`).join('');
+function crtaj(){c.innerHTML=`<g transform="translate(${200+x} ${160+y}) scale(${s}) rotate(${k=='kocka'?0:r}) translate(-200 -160)">${Z[k][1]()}</g>`;
+ for(const e of c.querySelectorAll('[data-n]'))if(e.dataset.n==sel)e.classList.add('sel');
+ $('opis').textContent=sel?'Odabrano: '+sel:'Ništa nije odabrano.'}
+function odaberi(n){sel=sel==n?null:n;crtaj()}
+function reset(){s=1;x=y=r=0;sel=null;R=[1,0,0,0,1,0,0,0,1];crtaj()}
+function tab(i){k=i;for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.k==i);$('tekst').textContent=Z[i][2];$('bod').textContent=Z[i][3];reset()}
+const mul=(A,B)=>[0,1,2].flatMap(i=>[0,1,2].map(j=>A[3*i]*B[j]+A[3*i+1]*B[3+j]+A[3*i+2]*B[6+j]));
+function rot(a,b){const ca=Math.cos(a),sa=Math.sin(a),cb=Math.cos(b),sb=Math.sin(b);R=mul([1,0,0,0,cb,-sb,0,sb,cb],mul([ca,0,sa,0,1,0,-sa,0,ca],R))}
+function zum(f){s=Math.min(5,Math.max(.6,s*f));crtaj()}
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b)tab(b.dataset.k)};
+$('plus').onclick=()=>zum(1.3);$('minus').onclick=()=>zum(1/1.3);$('vrati').onclick=reset;
+$('okreni').onclick=()=>{if(k=='kocka')rot(-Math.PI/8,0);else r=(r+90)%360;crtaj()};
+const pr=new Map();let put=0,cilj=null;
+const mj=()=>{const m=c.getScreenCTM();return 1/m.a};
+c.onpointerdown=e=>{if(!pr.size){put=0;cilj=e.target.closest('[data-n]')?.dataset.n||null}pr.set(e.pointerId,[e.clientX,e.clientY]);c.setPointerCapture(e.pointerId)};
+c.onpointermove=e=>{const o=pr.get(e.pointerId);if(!o)return;const n=[e.clientX,e.clientY],dx=(n[0]-o[0])*mj(),dy=(n[1]-o[1])*mj();
+ if(pr.size==2){const q=[...pr.entries()].find(p=>p[0]!=e.pointerId)[1],a=Math.hypot(o[0]-q[0],o[1]-q[1]),b=Math.hypot(n[0]-q[0],n[1]-q[1]);if(a>0)s=Math.min(5,Math.max(.6,s*b/a));x+=dx/2;y+=dy/2;put=99}
+ else{put+=Math.hypot(dx,dy);if(put>6){if(k=='kocka')rot(-dx/90,-dy/90);else{x+=dx;y+=dy}}}
+ pr.set(e.pointerId,n);if(put>6)crtaj()};
+c.onpointerup=e=>{if(pr.size==1&&put<=6&&cilj)odaberi(cilj);pr.delete(e.pointerId)};c.onpointercancel=e=>pr.delete(e.pointerId);
+c.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();zum(e.deltaY<0?1.1:1/1.1)},{passive:false});
+c.onkeydown=e=>{const g=e.target.closest('[data-n]');if(g&&(e.key=='Enter'||e.key==' ')){e.preventDefault();const n=g.dataset.n;odaberi(n);[...c.querySelectorAll('[data-n]')].find(v=>v.dataset.n==n)?.focus()}};
+$('boje').innerHTML=[['ink','Osnovna','osi, obrisi i oznake',''],['plava','Plava','glavni objekt: graf, lik, element',''],['zelena','Zelena','drugi objekt za usporedbu',''],['crvena','Crvena','sila, napon ili važna veličina iz teksta',''],['zlatna','Zlatna','mjere, kutovi i smjer struje',''],['siva','Siva','mreža, nevidljivi bridovi, pomoćne crte',''],['oda','Narančasta','samo ono što je učenik odabrao','']].map(b=>`<div><svg viewBox="0 0 200 34" preserveAspectRatio="none" aria-hidden="true"><path d="M4 17H196" stroke="var(--${b[0]})" stroke-width="${b[0]=='oda'?9:5}" stroke-linecap="round" ${b[3]?`stroke-dasharray="${b[3]}"`:''}/></svg><b>${b[1]}</b><span>${b[2]}</span></div>`).join('');
+tab('kocka')}</script></body></html>
