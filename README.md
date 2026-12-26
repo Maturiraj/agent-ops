@@ -27,6 +27,7 @@ Hrvatski, matematika i engleski uzor su za kvalitetu i opseg funkcija, ne predlo
 | Dokument | Sadržaj |
 |---|---|
 | [Pravila za skripte i ispite](docs/PRAVILA-SKRIPTE-I-ISPITI.md) | izvori, sadržaj poglavlja, provjere, štednja tokena |
+| [Što je zajedničko, a što vlastito](docs/ZAJEDNICKO-I-VLASTITO.md) | granica između aplikacije i predmeta, prijedlozi po predmetu |
 | [Plan po predmetima](docs/PLAN-PO-PREDMETIMA.md) | koraci, podjela posla i predložak analize |
 | [Otvoreni uvjeti](docs/OTVORENI-UVJETI.md) | što se smije uključiti i kada |
 | [Nove ideje](docs/PLAN-NOVE-IDEJE.md) | odobrene ideje za kasnije |
@@ -38,6 +39,7 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 26. 12. 2026. | Zajedničko je ono što se tiče cijele aplikacije, a vlastito sve što se tiče predmeta. | |
 | 26. 12. 2026. | Svaki predmet ima vlastitu logiku i izgled skripte i ispita. | jedan kostur po obitelji predmeta |
 | 26. 12. 2026. | Zasad se radi samo na podacima o ispitima. | |
 | 26. 12. 2026. | Jedna sesija vodi i skriptu i ispit svojeg predmeta. Prva je fizika. | |
