@@ -48,6 +48,7 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 26. 12. 2026. | Odgovori i bodovi strogo se provjeravaju za sve godine. Tekst zadataka prvo se dovršava za 2020.–2026., a u starijim ispitima s lošim tekstom prikazuje se slika zadatka. | dotjerivanje teksta za sve rokove odjednom |
 | 26. 12. 2026. | Jedna sesija izrađuje jedanaest skripti za ishode, pokrivenost, poglavlja, objašnjenja, slike i snimke, bez spajanja. [Plan skripti](docs/PLAN-SKRIPTI.md) | početak alata tek uz izradu predmeta |
 | 26. 12. 2026. | Službeni izvornici čuvaju se kao obične datoteke u zasebnim privatnim repozitorijima. Ništa se iz njih ne prenosi u javne bez odluke vlasnika. | samo poveznicu i otisak (Workflow) |
 | 26. 12. 2026. | Očita pogreška u službenom ključu: službena vrijednost ostaje sačuvana i prikazana uz napomenu, a priznati odgovor određuje vlasnik za svaki takav zadatak. | — |
