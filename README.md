@@ -48,6 +48,7 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 26. 12. 2026. | Zadnji korak podataka je priprema gotovih ispita u privatnoj bazi: čisti crteži, snimke po zadatku, bodovanje otvorenih odgovora, trajanje i dijelovi te jedna skripta za izvoz. Počinje za predmet kad su mu ključevi provjereni. Aplikacija se pritom ne mijenja. | |
 | 26. 12. 2026. | Oznake odgovora iz hrvatskog smiju se iz baze prenijeti u aplikaciju nakon neovisne provjere, kao nacrt PR-a. Tekst pitanja i slike iz baze i dalje se ne prenose. | zabrana prijenosa iz baze, samo za ovaj slučaj |
 | 26. 12. 2026. | Prihvaćen je cijeli [plan funkcija](docs/PLAN-FUNKCIJA.md): sve 53 funkcije, sve ideje i svih 16 odluka. Izrađuje se sve, ali tek nakon ispita i skripti. Prvo mora raditi osnovno, uz malu potrošnju tokena. | ispit gosta: prethodni ljetni rok umjesto najnovijeg; početak popravaka malih kvarova |
 | 26. 12. 2026. | [Plan funkcija](docs/PLAN-FUNKCIJA.md) je odobren i počinju popravci malih kvarova, bez spajanja. Osam AI agenata i dnevni pojmovi se izostavljaju. Roditelji dobivaju osnovni uvid besplatno, a tjedne izvještaje uz Pro. AI objašnjenje uz pitanje broji se u 150 poruka. | roditeljski portal samo uz Pro |
