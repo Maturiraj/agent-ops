@@ -48,6 +48,8 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 26. 12. 2026. | Pitanja, ponude i službeni odgovori prikazuju se točno kako su napisani u službenoj knjižici i ključu. To vrijedi i za razlomke, korijene, eksponente i ostale formule. [Pravila](docs/PRAVILA-SKRIPTE-I-ISPITI.md) | – |
+| 26. 12. 2026. | Skripta prepoznaje sve vrste zadataka u svim predmetima i godinama. Nepoznata vrsta ide na popis i ne svrstava se u najsličniju. | – |
 | 26. 12. 2026. | Prvo se precrtavaju svi crteži 2020.–2026. Dijelovi za dodir označavaju se nakon toga, predmet po predmet i samo gdje pomažu učenju. [Pravila crtanja](docs/PRAVILA-CRTEZA.md#interaktivnost) | – |
 | 26. 12. 2026. | Odobren je izgled precrtanih crteža i izrada svih crteža iz ispita 2020.–2026., samo u privatni repozitorij. Fotografije, umjetnička djela, povijesni izvori i karikature ostaju izvorne slike, a tablice se slažu kao tablice. [Pravila crtanja](docs/PRAVILA-CRTEZA.md) | – |
 | 26. 12. 2026. | Interaktivni dijelovi izrađuju se jednom, kao zajedničke komponente za ispite i skripte. Prvo crtež i graf s klizačima, samo kao nacrti PR-ova. [Plan](docs/PLAN-INTERAKTIVNO.md) | – |
