@@ -19,4 +19,4 @@ Popis onoga što se dogovara jednom, za sve predmete. „Dogovoreno” znači da
 | 13 | Nastavnici | za vlasnika | tko pregledava koji predmet i do kada |
 | 14 | Objava i baza | dogovoreno | odvojeno odobrenje za svako izdanje i svaku promjenu baze |
 
-Stavke 5 do 10 rješava jedna sesija po dokumentu od najviše dvije stranice, prije koda. Vlasnik ih odobrava zajedno.
+Stavke 5 do 10 razrađene su u [dogovoru za šest tema](DOGOVOR-ZAPISI.md). Dok ga vlasnik ne odobri, i dalje koče izradu.
