@@ -48,6 +48,7 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 26. 12. 2026. | Odobren je raspored za kratki odgovor, zadatak s postupkom, crtanje i pisane sastave, i ugrađuje se u sve ogledne ispite. [Pravila](docs/PRAVILA-SKRIPTE-I-ISPITI.md) | |
 | 26. 12. 2026. | U realističnim sjenčanim ilustracijama, npr. organima i životinjama, sjenčani dio ostaje izvorna slika iz knjižice. Slova, brojeve, nazive i strelice crtamo mi. [Pravila](docs/PRAVILA-CRTEZA.md) | dopunjuje odluku o izvornim slikama |
 | 26. 12. 2026. | Pitanja, ponude i službeni odgovori prikazuju se točno kako su napisani u službenoj knjižici i ključu. To vrijedi i za razlomke, korijene, eksponente i ostale formule. [Pravila](docs/PRAVILA-SKRIPTE-I-ISPITI.md) | – |
 | 26. 12. 2026. | Skripta prepoznaje sve vrste zadataka u svim predmetima i godinama. Nepoznata vrsta ide na popis i ne svrstava se u najsličniju. | – |
