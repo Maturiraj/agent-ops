@@ -1,143 +1,189 @@
-predmet,poglavlje,sirina,vrsta,selektor,velicina,zajednicki_uzrok
-mat-visa,p01,375,odgovor niži od 32 px,div.icp-opt,36,
-geo,g01,375,šire od zaslona,div.sec-badge,13,vjerojatno: .sec-badge (geo i hrv)
-hrv,h01,375,šire od zaslona,div.sec-badge,58,vjerojatno: .sec-badge (geo i hrv)
-hrv,h01,375,šire od zaslona,table.tbl,33,
-eng-visa,poglavlje-02,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-03,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-04,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-05,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-06,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-07,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-08,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-09,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-10,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-11,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-12,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-13,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-14,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-15,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-16,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-17,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-18,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-19,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-visa,poglavlje-20,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-niza,poglavlje-01,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-niza,poglavlje-02,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-niza,poglavlje-03,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-niza,poglavlje-04,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-niza,poglavlje-05,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-niza,poglavlje-06,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-niza,poglavlje-07,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-niza,poglavlje-08,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-niza,poglavlje-09,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-niza,poglavlje-10,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-niza,poglavlje-11,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-niza,poglavlje-12,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-niza,poglavlje-13,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-niza,poglavlje-14,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-eng-niza,poglavlje-15,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-geo,g02,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-geo,g03,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-geo,g04,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-geo,g05,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-geo,g06,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-geo,g07,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-geo,g08,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-geo,g09,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-geo,g10,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-geo,g11,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-geo,g12,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-geo,g13,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-geo,g14,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-geo,g15,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-geo,g16,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-kem,atomski-i-maseni-broj,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-kem,elektronska-konfiguracija,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-kem,periodni-sustav,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-kem,kemijske-veze,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p00a,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p00b,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p02,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p03,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p04,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p05,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p06,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p07,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p08,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p09,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p10,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p11,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p12,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p13,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p14,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p15,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p16,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p17,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p18,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p19,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p20,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-visa,p21,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p00a,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p00b,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p01,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p02,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p03,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p04,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p05,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p06,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p07,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p08,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p09,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p10,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p11,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p12,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p13,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p14,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p15,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p16,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p17,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p18,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-mat-niza,p19,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-soc,poglavlje-02,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-soc,poglavlje-03,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-soc,poglavlje-04,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-soc,poglavlje-05,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-soc,poglavlje-06,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-soc,poglavlje-07,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-soc,poglavlje-08,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-soc,poglavlje-09,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-soc,poglavlje-10,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-soc,poglavlje-11,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-soc,poglavlje-12,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h02,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h03,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h04,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h05,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h06,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h07,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h08,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h09,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h10,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h11,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h12,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h13,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h14,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h15,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h16,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h17,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h18,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h19,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h20,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h21,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h22,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h23,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h24,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h25,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h26,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h27,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h28,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h29,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h30,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h31,,"gost ne može otvoriti (traži račun), nije mjereno",,,
-hrv,h32,,"gost ne može otvoriti (traži račun), nije mjereno",,,
+predmet,poglavlje,sirina,kvar,element,kviz_rijesen
+eng-niza,poglavlje-01,,,,ne
+eng-niza,poglavlje-02,,,,da
+eng-niza,poglavlje-03,,,,da
+eng-niza,poglavlje-04,,,,da
+eng-niza,poglavlje-05,,,,da
+eng-niza,poglavlje-06,,,,da
+eng-niza,poglavlje-07,,,,da
+eng-niza,poglavlje-08,,,,da
+eng-niza,poglavlje-09,,,,da
+eng-niza,poglavlje-10,,,,ne
+eng-niza,poglavlje-11,,,,da
+eng-niza,poglavlje-12,,,,da
+eng-niza,poglavlje-13,,,,da
+eng-niza,poglavlje-14,,,,da
+eng-niza,poglavlje-15,,,,da
+eng-visa,poglavlje-01,,,,da
+eng-visa,poglavlje-02,,,,da
+eng-visa,poglavlje-03,,,,da
+eng-visa,poglavlje-04,,,,da
+eng-visa,poglavlje-05,,,,ne
+eng-visa,poglavlje-06,,,,da
+eng-visa,poglavlje-07,,,,da
+eng-visa,poglavlje-08,,,,da
+eng-visa,poglavlje-09,,,,ne
+eng-visa,poglavlje-10,,,,da
+eng-visa,poglavlje-11,,,,da
+eng-visa,poglavlje-12,,,,ne
+eng-visa,poglavlje-13,,,,ne
+eng-visa,poglavlje-14,375,greška u kodu: null.querySelectorAll,,da
+eng-visa,poglavlje-14,1280,greška u kodu: null.querySelectorAll,,da
+eng-visa,poglavlje-15,,,,da
+eng-visa,poglavlje-16,,,,da
+eng-visa,poglavlje-17,,,,da
+eng-visa,poglavlje-18,,,,da
+eng-visa,poglavlje-19,,,,da
+eng-visa,poglavlje-20,,,,ne
+geo,g01,,,,da
+geo,g02,,,,da
+geo,g03,,,,da
+geo,g04,,,,da
+geo,g05,,,,da
+geo,g06,,,,da
+geo,g07,,,,da
+geo,g08,,,,da
+geo,g09,,,,da
+geo,g10,,,,da
+geo,g11,,,,da
+geo,g12,,,,da
+geo,g13,,,,da
+geo,g14,,,,da
+geo,g15,,,,da
+geo,g16,,,,da
+hrv,h01,375,šire od zaslona,div.sec-badge,da
+hrv,h01,375,šire od zaslona,table.tbl,da
+hrv,h02,,,,da
+hrv,h03,375,šire od zaslona,div.sec-badge,da
+hrv,h04,375,šire od zaslona,div.sh3-badge,da
+hrv,h04,375,šire od zaslona,div.sec-badge,da
+hrv,h05,375,šire od zaslona,div.sh5-badge,da
+hrv,h05,375,šire od zaslona,div.sec-badge,da
+hrv,h06,375,šire od zaslona,div.sec-badge,da
+hrv,h06,375,šire od zaslona,div.sh6-badge,da
+hrv,h07,375,šire od zaslona,div.sh7-badge,da
+hrv,h07,375,šire od zaslona,div.sec-badge,da
+hrv,h08,375,šire od zaslona,div.sec-badge,da
+hrv,h08,375,šire od zaslona,div.sh8-badge,da
+hrv,h08,375,u tekstu piše „undefined”,,da
+hrv,h08,1280,u tekstu piše „undefined”,,da
+hrv,h09,375,šire od zaslona,div.sh9-badge,da
+hrv,h09,375,šire od zaslona,div.sec-badge,da
+hrv,h09,375,šire od zaslona,table.tbl,da
+hrv,h09,375,u tekstu piše „undefined”,,da
+hrv,h09,1280,u tekstu piše „undefined”,,da
+hrv,h10,375,šire od zaslona,div.sh10-badge,da
+hrv,h11,375,šire od zaslona,div.sec-badge,da
+hrv,h11,375,šire od zaslona,div.sh11-badge,da
+hrv,h12,375,šire od zaslona,div.sec-badge,da
+hrv,h13,375,šire od zaslona,table.tbl,da
+hrv,h13,375,šire od zaslona,div.sec-badge,da
+hrv,h13,1280,greška u konzoli: ReferenceError (track),,da
+hrv,h14,375,šire od zaslona,div.sec-badge,da
+hrv,h14,375,greška u konzoli: ReferenceError (track),,da
+hrv,h14,1280,greška u konzoli: ReferenceError (track),,da
+hrv,h15,375,šire od zaslona,div.sec-badge,da
+hrv,h15,375,greška u konzoli: ReferenceError (track),,da
+hrv,h15,1280,greška u konzoli: ReferenceError (track),,da
+hrv,h16,375,šire od zaslona,div.sec-badge,da
+hrv,h16,375,greška u konzoli: ReferenceError (track),,da
+hrv,h16,1280,greška u konzoli: ReferenceError (track),,da
+hrv,h17,375,šire od zaslona,div.sec-badge,da
+hrv,h18,375,šire od zaslona,div.sec-badge,da
+hrv,h18,375,šire od zaslona,table.ps-matrix-tbl,da
+hrv,h19,375,šire od zaslona,div.sec-badge,da
+hrv,h20,375,šire od zaslona,div.sec-badge,da
+hrv,h20,375,šire od zaslona,table.ref-tbl,da
+hrv,h21,375,šire od zaslona,div.sec-badge,da
+hrv,h22,375,šire od zaslona,div.sec-badge,da
+hrv,h23,375,šire od zaslona,div.sec-badge,da
+hrv,h24,375,šire od zaslona,div.sec-badge,da
+hrv,h25,375,šire od zaslona,div.sec-badge,da
+hrv,h26,375,šire od zaslona,div.sec-badge,da
+hrv,h27,375,šire od zaslona,div.sec-badge,da
+hrv,h28,375,šire od zaslona,div.sec-badge,da
+hrv,h29,,,,ne
+hrv,h30,,,,ne
+hrv,h31,,,,ne
+hrv,h32,,,,ne
+kem,atomski-i-maseni-broj,,,,da
+kem,elektronska-konfiguracija,,,,da
+kem,grada-atoma,,,,da
+kem,kemijske-veze,,,,da
+kem,periodni-sustav,,,,da
+mat-niza,p00a,375,šire od zaslona,div.feat-card,ne
+mat-niza,p00a,375,šire od zaslona,div.how-body,ne
+mat-niza,p00b,,,,ne
+mat-niza,p01,,,,da
+mat-niza,p02,,,,da
+mat-niza,p03,,,,da
+mat-niza,p04,,,,da
+mat-niza,p05,,,,da
+mat-niza,p06,,,,da
+mat-niza,p07,,,,da
+mat-niza,p08,,,,da
+mat-niza,p09,,,,da
+mat-niza,p10,,,,da
+mat-niza,p11,,,,da
+mat-niza,p12,,,,da
+mat-niza,p13,,,,da
+mat-niza,p14,,,,da
+mat-niza,p15,,,,da
+mat-niza,p16,,,,da
+mat-niza,p17,,,,da
+mat-niza,p18,,,,da
+mat-niza,p19,,,,ne
+mat-visa,p00a,,,,ne
+mat-visa,p00b,,,,ne
+mat-visa,p01,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p02,375,šire od zaslona,span.sec-time,da
+mat-visa,p02,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p03,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p04,375,šire od zaslona,span.sec-time,da
+mat-visa,p04,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p05,375,šire od zaslona,h2.sec-badge,da
+mat-visa,p05,375,šire od zaslona,span.sec-time,da
+mat-visa,p05,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p06,375,šire od zaslona,span.sec-time,da
+mat-visa,p06,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p07,375,šire od zaslona,span.sec-time,da
+mat-visa,p07,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p08,375,šire od zaslona,span.sec-time,da
+mat-visa,p08,375,šire od zaslona,h2.sec-badge,da
+mat-visa,p08,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p09,375,šire od zaslona,h2.sec-badge,da
+mat-visa,p09,375,šire od zaslona,span.sec-time,da
+mat-visa,p09,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p10,375,šire od zaslona,span.sec-time,da
+mat-visa,p10,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p11,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p12,375,šire od zaslona,span.sec-time,da
+mat-visa,p12,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p13,375,šire od zaslona,span.sec-time,da
+mat-visa,p13,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p14,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p15,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p16,375,šire od zaslona,span.sec-time,da
+mat-visa,p16,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p17,375,šire od zaslona,span.sec-time,da
+mat-visa,p17,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p18,375,šire od zaslona,span.sec-time,da
+mat-visa,p18,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p19,375,šire od zaslona,span.sec-time,da
+mat-visa,p19,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p20,375,odgovor niži od 32 px,div.icp-opt,da
+mat-visa,p21,375,šire od zaslona,span.sec-time,da
+mat-visa,p21,375,šire od zaslona,h2.sec-badge,da
+mat-visa,p21,375,odgovor niži od 32 px,div.icp-opt,da
+soc,poglavlje-01,,,,da
+soc,poglavlje-02,,,,da
+soc,poglavlje-03,,,,da
+soc,poglavlje-04,,,,da
+soc,poglavlje-05,,,,da
+soc,poglavlje-06,,,,da
+soc,poglavlje-07,,,,da
+soc,poglavlje-08,,,,da
+soc,poglavlje-09,,,,da
+soc,poglavlje-10,,,,da
+soc,poglavlje-11,,,,da
+soc,poglavlje-12,,,,da
