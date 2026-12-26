@@ -71,7 +71,7 @@ Alati: pokrivenost (Python), slaganje (Node), provjera sadržaja (Node) i probno
 
 1. **Ispiti imaju vlastita pravila.** Tekst, bodovi, trajanje i prilozi doslovno su iz službene knjižice. Ključ svakog zadatka potvrđuju dva neovisna čitanja. Rješenja su samo na poslužitelju i u privatnom repozitoriju. Djelomični bodovi slijede službeni ključ. Ispit s ijednom nepotvrđenom česticom ne objavljuje se.
 2. **Tri stanja predmeta:** „u izradi”, „spremno za nastavnika”, „odobreno za objavu”. Čekanje nastavnika ne zaustavlja rad na drugom već odobrenom predmetu.
-3. **Ogledno poglavlje po obitelji** (jezici, računski i prirodoslovni, društveni, materinski) odobrava se jednom, s izgledom na mobitelu. Za ostale predmete iste obitelji dovoljno je odobriti podjelu poglavlja i boje.
+3. **Ogledno poglavlje i ogledni ispit ima svaki predmet.** Vlasnik ih odobrava na mobitelu prije ostatka predmeta. Zamjenjuje raniju dopunu o jednom poglavlju po obitelji.
 4. **JSON ima mjesto za crteže, formule, zvuk i interaktivne dijelove.** Izrađuju se kao zajedničke komponente i pozivaju imenom.
 5. **Miješanje odgovora ima iznimke:** brojčani niz, kronologija i odgovori poput „ništa od navedenog” zadržavaju redoslijed.
 6. **Autorski kvizovi u skriptama** označeni su kao takvi, a provjera ih uspoređuje sa službenim ispitima. Dopušteni broj se ne povećava.

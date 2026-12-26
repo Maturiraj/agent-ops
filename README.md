@@ -1,0 +1,50 @@
+# Maturiraj: pravila i način rada
+
+Jedno mjesto za pravila koja trenutačno vrijede. Svaka sesija čita ovu stranicu prije rada. Ako se dva dokumenta razlikuju, vrijedi noviji redak u tablici odluka, a stari se dokument ispravlja.
+
+## Što se sada radi
+
+**Samo podaci o ispitima** (od 26. 12. 2026.). Skripte, izgled, logika i kod stoje dok vlasnik ne kaže drukčije.
+
+Redoslijed: podaci → logika svakog predmeta → analiza predmeta → izgled s vlasnikom → izrada → pregled nastavnika → objava.
+
+## Glavno načelo
+
+**Svaki predmet je aplikacija za sebe.** Skripta i ispit svakog predmeta imaju vlastitu logiku, dijelove, vježbe i izgled, prema gradivu i stvarnoj maturi iz tog predmeta. Predmeti ne smiju izgledati kao isti predložak u drugoj boji.
+
+| Vlastito za svaki predmet | Jednako svugdje, učenik to ne primjećuje |
+|---|---|
+| izgled, boje i raspored | prijava i račun |
+| tok lekcije i vrste vježbi | spremanje napretka |
+| alati, crteži i simulacije | pravo pristupa i naplata |
+| tijek ispita i vrste zadataka | zaštita rješenja na poslužitelju |
+| način ponavljanja i prikaz rezultata | prijava pogreške |
+
+Hrvatski, matematika i engleski uzor su za kvalitetu i opseg funkcija, ne predložak koji se kopira.
+
+## Dokumenti
+
+| Dokument | Sadržaj |
+|---|---|
+| [Pravila za skripte i ispite](docs/PRAVILA-SKRIPTE-I-ISPITI.md) | izvori, sadržaj poglavlja, provjere, štednja tokena |
+| [Plan po predmetima](docs/PLAN-PO-PREDMETIMA.md) | koraci, podjela posla i predložak analize |
+| [Otvoreni uvjeti](docs/OTVORENI-UVJETI.md) | što se smije uključiti i kada |
+| [Nove ideje](docs/PLAN-NOVE-IDEJE.md) | odobrene ideje za kasnije |
+| [Game Mode](game-mode/PLAN-IGARA.md) | plan igara |
+
+## Odluke vlasnika
+
+Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označava i ne briše.
+
+| Datum | Odluka | Zamjenjuje |
+|---|---|---|
+| 26. 12. 2026. | Svaki predmet ima vlastitu logiku i izgled skripte i ispita. | jedan kostur po obitelji predmeta |
+| 26. 12. 2026. | Zasad se radi samo na podacima o ispitima. | |
+| 26. 12. 2026. | Jedna sesija vodi i skriptu i ispit svojeg predmeta. Prva je fizika. | |
+| 26. 12. 2026. | Prije pisanja idu arhitektura, podaci i analiza predmeta. | |
+| 26. 12. 2026. | Sociologija: 15 poglavlja i priprema za ispit. Obrazovanje, religija i rad ostaju obvezni. | 29 cjelina |
+| 26. 12. 2026. | Spaja samo jedna sesija i samo uz vlasnikovo odobrenje. Objava i promjena baze odobravaju se zasebno. | |
+
+## Tko mijenja pravila
+
+Pravilo mijenja samo vlasnik. Upisuje ga orkestrator. Ostale sesije prijedlog šalju orkestratoru, ne mijenjaju dokumente same.
