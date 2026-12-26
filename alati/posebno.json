@@ -1,0 +1,198 @@
+{
+ "HRV": {
+  "podaci": "polazni tekstovi uz svaku skupinu pitanja, sažetak i esej s kriterijima, popis djela za 2027.",
+  "skripta": "lekcija polazi od ulomka: dokaz, postupak, učinak; lektira i jezik imaju različit tok.",
+  "ispit": "tekst i pitanja vidljivi zajedno; esej i sažetak imaju zasebnu radnu površinu i brojač riječi.",
+  "provjera": "djela i citati prema izdanju, esej prema službenoj rubrici, nastavnik hrvatskog.",
+  "stanje": "Skripta i ispiti postoje. Otvoreni PR-ovi skripte #12, #62, #67, #68 i #93."
+ },
+ "MAT": {
+  "podaci": "crtež uz svaki zadatak, bodovi po koraku, knjižica formula, odvojene razine A i B.",
+  "skripta": "zadatak se rješava korak po korak; pomoć otkriva samo sljedeći korak.",
+  "ispit": "kalkulator, formule i skica uz zadatak; postupak se boduje zasebno.",
+  "provjera": "svaki rezultat ponovno izračunat skriptom, zatim nastavnik.",
+  "stanje": "Skripta i ispiti postoje."
+ },
+ "ENG": {
+  "podaci": "snimke po zadatku, prijepisi, tekstovi za čitanje, primjeri i kriteriji pisanja.",
+  "skripta": "odvojeni tokovi za čitanje, slušanje, uporabu jezika i pisanje.",
+  "ispit": "dijelovi idu službenim redom i trajanjem; broj slušanja kao na ispitu.",
+  "provjera": "snimka odgovara pitanju, ključ provjeren dvaput, pisanje pregledava nastavnik.",
+  "stanje": "Skripta i ispiti postoje. Tekstovi i ključevi se usklađuju."
+ },
+ "FIZ": {
+  "podaci": "skice, grafovi, vrijednosti konstanti i bodovi po koraku otvorenih zadataka.",
+  "skripta": "predvidi, nacrtaj, odaberi zakon, izračunaj, provjeri smisao; simulacija mijenja jednu veličinu.",
+  "ispit": "knjižica formula i kalkulator; odvojena polja za postupak i rezultat.",
+  "provjera": "jedinice i rezultat računa skripta, pokuse pregledava nastavnik.",
+  "stanje": "Prvi predmet. Skripta je u PR-ovima #30 i #91, ogledni ispit u nacrtu."
+ },
+ "KEM": {
+  "podaci": "jednadžbe i strukturne formule kao podaci, periodni sustav, opisi pokusa.",
+  "skripta": "od opažanja do čestica, pa do jednadžbe i računa.",
+  "ispit": "periodni sustav uz zadatak; jednadžba se upisuje i provjerava izjednačenje.",
+  "provjera": "jednadžbe i račun provjerava skripta; pokusi i sigurnost idu nastavniku.",
+  "stanje": "Stare skripte imaju popis činjenica za ispravak. PR-ovi #29, #77 i #85."
+ },
+ "BIO": {
+  "podaci": "slike s oznakama, grafovi i tablice pokusa, dvije knjižice.",
+  "skripta": "prepoznaj na slici, predvidi posljedicu, provjeri podatkom, poveži razine od stanice do ekosustava.",
+  "ispit": "slika se uvećava i označava; zatvoreni i otvoreni dio prate dvije knjižice.",
+  "provjera": "prva pomoć i zdravlje obvezno kod nastavnika; nazivi prema katalogu.",
+  "stanje": "Poglavlja 1 do 22 u PR-ovima #66, #71, #82, #83 i #92."
+ },
+ "INF": {
+  "podaci": "programski zadaci kao tekst, ne slika; prilog sa sintaksom.",
+  "skripta": "predvidi izlaz, ispuni tablicu vrijednosti, pa pokreni.",
+  "ispit": "tablica praćenja i brojevni sustavi; program se ne pokreće tijekom ispita.",
+  "provjera": "svaki program izvršen skriptom, izlaz uspoređen s ključem.",
+  "stanje": "Skripta u PR-u #8."
+ },
+ "LOG": {
+  "podaci": "simboli kao tekst, istinitosne tablice i dijagrami, dopušteni istovrijedni zapisi.",
+  "skripta": "prevedi rečenicu u simbole, pa dokaži ili nađi protuprimjer.",
+  "ispit": "tipkovnica sa simbolima; tablica se ispunjava na zaslonu.",
+  "provjera": "valjanost provjerava skripta, nazivlje nastavnik.",
+  "stanje": "Nema skripte ni ispita u aplikaciji."
+ },
+ "SOC": {
+  "podaci": "polazni tekstovi, grafikoni i podaci s godinom i uzorkom.",
+  "skripta": "jedan slučaj protumačen iz više teorija, pa provjera na podatku.",
+  "ispit": "16 pitanja izbora, 12 kratkih odgovora i 5 zadataka uz polazni sadržaj, prema planu.",
+  "provjera": "svaka brojka i istraživanje imaju izvor; popis netočnih tvrdnji je u podacima.",
+  "stanje": "Podjela na 15 poglavlja i pripremu odobrena. PR-ovi #70, #75 i #84 se preslaguju."
+ },
+ "PSI": {
+  "podaci": "opisi slučajeva i istraživanja, crteži mozga i osjetila.",
+  "skripta": "scenarij, izbor pojma i razlog zašto sličan pojam nije točan.",
+  "ispit": "zadaci uz istraživanje drže opis vidljivim.",
+  "provjera": "bez dijagnoza stvarnih osoba; istraživanja prema izvorniku.",
+  "stanje": "Skripta u PR-u #11."
+ },
+ "POV": {
+  "podaci": "povijesni izvori i karte iz knjižice, datumi i osobe kao podaci.",
+  "skripta": "izvor, vrijeme, mjesto, uzrok i posljedica; vremenska crta kroz cijeli predmet.",
+  "ispit": "izvor ostaje uz pitanja; redanje i smještaj na kartu.",
+  "provjera": "datumi i navodi prema izvoru; osjetljive teme pregledava nastavnik.",
+  "stanje": "Skripta u PR-u #7, crteži u #90."
+ },
+ "GEO": {
+  "podaci": "karte, mjerila, klimatski dijagrami i dobne piramide u punoj kvaliteti.",
+  "skripta": "karta i legenda prvo, pa podatak, pa objašnjenje prostora.",
+  "ispit": "uvećanje karte i mjerenje udaljenosti; račun mjerila.",
+  "provjera": "obrisi iz provjerenih podataka, statistika s godinom.",
+  "stanje": "Skripta je spojena, crteži u PR-u #89."
+ },
+ "PIG": {
+  "podaci": "propisi s datumom važenja, gospodarski pokazatelji s godinom.",
+  "skripta": "odluka, nadležno tijelo, posljedica i što građanin može učiniti.",
+  "ispit": "grafovi ponude i potražnje, izborni račun uz zadatak.",
+  "provjera": "svaki propis ponovno provjeren prije objave.",
+  "stanje": "Poglavlja 1 do 18 u PR-ovima #76, #80 i #86."
+ },
+ "ETI": {
+  "podaci": "opisi slučajeva, tekstovi za esej i komentari ocjenjivača.",
+  "skripta": "činjenice, dionici, sukob vrijednosti, dvije teorije, vlastita odluka.",
+  "ispit": "esej s rubrikom; različite odluke mogu dobiti sve bodove.",
+  "provjera": "zakoni i citati prema izvorniku, najtemeljitiji pregled nastavnika.",
+  "stanje": "Skripta u PR-u #31, činjenice djelomično provjerene."
+ },
+ "FIL": {
+  "podaci": "filozofski ulomci s navodom izdanja, godišnje izborno područje.",
+  "skripta": "problem, argument, prigovor, odgovor.",
+  "ispit": "dva teksta usporedno i uređivač eseja.",
+  "provjera": "pripisivanje misli autoru prema izvorniku.",
+  "stanje": "Poglavlja 1 do 18 u PR-ovima #74, #81 i #87."
+ },
+ "VJE": {
+  "podaci": "biblijski i crkveni tekstovi s oznakom mjesta.",
+  "skripta": "razlikuj biblijski tekst, dokument i komentar, pa poveži s pojmom.",
+  "ispit": "odlomak ostaje uz pitanja.",
+  "provjera": "ocjenjuje se znanje, ne uvjerenje; pregledava vjeroučitelj.",
+  "stanje": "Nema skripte ni ispita u aplikaciji."
+ },
+ "LIU": {
+  "podaci": "reprodukcije u visokoj kvaliteti, autor, godina i prava na sliku.",
+  "skripta": "prvo gledanje bez podataka, pa ucrtavanje kompozicije i usporedba dvaju djela.",
+  "ispit": "uvećanje detalja, dvije slike usporedno i pisana analiza.",
+  "provjera": "prava na svaku sliku i točnost pripisivanja.",
+  "stanje": "Nema skripte ni ispita u aplikaciji."
+ },
+ "GLU": {
+  "podaci": "snimke po zadatku, popis kataloških primjera i stavaka, prava na snimke.",
+  "skripta": "prvo slušanje bez autora, pa označavanje promjena i usporedba.",
+  "ispit": "21 zadatak iz konteksta i 30 zadataka slušanja, prema planu; broj slušanja kao na ispitu.",
+  "provjera": "snimka odgovara stavku; slušni dio pregledava nastavnik.",
+  "stanje": "Nema skripte ni ispita u aplikaciji."
+ },
+ "NJEM": {
+  "podaci": "snimke, prijepisi, tekstovi i kriteriji pisanja za A i B.",
+  "skripta": "rečenica se slaže iz dijelova: položaj glagola i rekcija u središtu.",
+  "ispit": "čitanje, slušanje i pisanje zasebno; B i A imaju različitu duljinu pisanja.",
+  "provjera": "izgovor i primjere pregledava nastavnik njemačkog.",
+  "stanje": "Poglavlja A1 do A15 u PR-ovima #73, #79 i #88. Zadaci još nisu pregledani."
+ },
+ "TAL": {
+  "podaci": "snimke, prijepisi, tekstovi i kriteriji pisanja za A i B.",
+  "skripta": "prati na koga se odnosi zamjenica; pomoćni glagol i ton prema sugovorniku.",
+  "ispit": "B poruka 60–80, A 150–180 riječi.",
+  "provjera": "ne miješati s talijanskim kao materinskim; nastavnik.",
+  "stanje": "Nema skripte ni ispita u aplikaciji. Zadaci još nisu pregledani."
+ },
+ "SPA": {
+  "podaci": "snimke s više govornika, prijepisi i kriteriji pisanja.",
+  "skripta": "vremenska crta odvaja događaj od pozadine; indikativ i konjunktiv u opreci.",
+  "ispit": "B 60–80, A 150–180 riječi; promjena govornika u odgovoru.",
+  "provjera": "prihvatljive varijante prema normi; nastavnik.",
+  "stanje": "Nema skripte ni ispita u aplikaciji. Zadaci još nisu pregledani."
+ },
+ "FRA": {
+  "podaci": "snimke povezanog govora, prijepisi i kriteriji pisanja.",
+  "skripta": "slušaj prije čitanja i pronađi granice riječi.",
+  "ispit": "B 60–80, A 150–180 riječi; razlikuje krivo čuto od nepoznatog.",
+  "provjera": "izgovor i primjeri; nastavnik.",
+  "stanje": "Nema skripte ni ispita u aplikaciji. Zadaci još nisu pregledani."
+ },
+ "LAT": {
+  "podaci": "odlomci, popis autora po razini i oblici riječi.",
+  "skripta": "predikat prvo, zatim nastavci, konstrukcija i značenje.",
+  "ispit": "B uz pomoć i kraći odlomak, A bez pomoći; prijevod se otkriva naknadno.",
+  "provjera": "oblike provjerava skripta, prijevod nastavnik.",
+  "stanje": "Nema skripte ni ispita u aplikaciji."
+ },
+ "GRK": {
+  "podaci": "politonički tekst kao Unicode, ne slika.",
+  "skripta": "od oblika do ulomka i kulturne reference.",
+  "ispit": "grčka tipkovnica i rječničke natuknice.",
+  "provjera": "čitljivost znakova na telefonu, zatim nastavnik.",
+  "stanje": "Nema skripte ni ispita u aplikaciji."
+ },
+ "SRP": {
+  "podaci": "ćirilični tekstovi, propisana djela i kriteriji eseja.",
+  "skripta": "dokaz u tekstu, jezična pojava, razdoblje, odlomak interpretacije.",
+  "ispit": "tekst uz pitanja, esej na ćirilici.",
+  "provjera": "nastavnik iz programa na srpskom.",
+  "stanje": "Nema skripte ni ispita u aplikaciji."
+ },
+ "CES": {
+  "podaci": "mali broj dostupnih rokova; praznine zapisati prije plana.",
+  "skripta": "jezična norma odvojeno od književnog postupka.",
+  "ispit": "vrsta pisanog rada prema katalogu.",
+  "provjera": "izvorni govornik.",
+  "stanje": "Nema skripte ni ispita u aplikaciji. Zadaci još nisu pregledani."
+ },
+ "MAG": {
+  "podaci": "mađarski tekstovi i izvorni kriteriji eseja.",
+  "skripta": "motivi, izbor riječi i interpretacija.",
+  "ispit": "razumijevanje, jezik i esej zasebno.",
+  "provjera": "nastavnik iz programa na mađarskom.",
+  "stanje": "Nema skripte ni ispita u aplikaciji."
+ },
+ "ITA": {
+  "podaci": "propisani popis djela i kriteriji materinskog jezika.",
+  "skripta": "stil i kontekst, usporedba ulomaka, jezični izbor.",
+  "ispit": "analiza književnosti i jezika zasebno, bez pragova stranog jezika.",
+  "provjera": "nastavnik iz programa na talijanskom.",
+  "stanje": "Nema skripte ni ispita u aplikaciji. Zadaci još nisu pregledani."
+ }
+}
