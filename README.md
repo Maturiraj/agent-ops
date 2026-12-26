@@ -55,6 +55,7 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 | 26. 12. 2026. | Jedna sesija vodi i skriptu i ispit svojeg predmeta. Prva je fizika. | |
 | 26. 12. 2026. | Prije pisanja idu arhitektura, podaci i analiza predmeta. | |
 | 26. 12. 2026. | Sociologija: 15 poglavlja i priprema za ispit. Obrazovanje, religija i rad ostaju obvezni. | 29 cjelina |
+| 26. 12. 2026. | Prvo se rade ispiti. Počinje se pregledom postojećeg hrvatskog ispita, da se ništa ne radi dvaput. [Nalaz](docs/ISPIT-HRVATSKI-PREGLED.md) | |
 | 26. 12. 2026. | Spaja samo jedna sesija i samo uz vlasnikovo odobrenje. Objava i promjena baze odobravaju se zasebno. | |
 
 ## Tko mijenja pravila
