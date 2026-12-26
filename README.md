@@ -48,6 +48,7 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 26. 12. 2026. | Kod karata podloga ostaje izvorna slika iz knjižice. Natpise, brojeve, strelice i legendu crtamo mi. [Pravila](docs/PRAVILA-CRTEZA.md) | precrtavanje karata u cijelosti |
 | 26. 12. 2026. | Srpski iz ljetnog roka 2020. boduje se od 81 boda, uz napomenu da je službeni najveći broj 85 i da su četiri zadatka poništena. Iznimka vrijedi samo za taj ispit, jer službeno pravilo za taj slučaj ne postoji. | iznimka od pravila da zbroj mora biti jednak službenom |
 | 26. 12. 2026. | Odobren je raspored za kratki odgovor, zadatak s postupkom, crtanje i pisane sastave, i ugrađuje se u sve ogledne ispite. [Pravila](docs/PRAVILA-SKRIPTE-I-ISPITI.md) | |
 | 26. 12. 2026. | U realističnim sjenčanim ilustracijama, npr. organima i životinjama, sjenčani dio ostaje izvorna slika iz knjižice. Slova, brojeve, nazive i strelice crtamo mi. [Pravila](docs/PRAVILA-CRTEZA.md) | dopunjuje odluku o izvornim slikama |
