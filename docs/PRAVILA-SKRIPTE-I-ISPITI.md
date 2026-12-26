@@ -69,7 +69,14 @@ Alati: pokrivenost (Python), slaganje (Node), provjera sadržaja (Node) i probno
 
 ## B. Prihvaćene dopune
 
-1. **Ispiti imaju vlastita pravila.** Tekst, bodovi, trajanje i prilozi doslovno su iz službene knjižice. Ključ svakog zadatka potvrđuju dva neovisna čitanja. Rješenja su samo na poslužitelju i u privatnom repozitoriju. Djelomični bodovi slijede službeni ključ. Ispit s ijednom nepotvrđenom česticom ne objavljuje se. U ispitima do 2019. zadatak s lošim prijepisom prikazuje se kao slika iz knjižice, bez rješenja.
+1. **Ispiti imaju vlastita pravila.** Tekst, bodovi, trajanje i prilozi doslovno su iz službene knjižice. Ključ svakog zadatka potvrđuju dva neovisna čitanja. Rješenja su samo na poslužitelju i u privatnom repozitoriju. Djelomični bodovi slijede službeni ključ. Ispit s ijednom nepotvrđenom česticom ne objavljuje se.
+   Zadatak je spreman tek kad ima:
+   - cijeli tekst, ponuđene odgovore, upute i polazni tekst
+   - tablice, grafove, sheme, geometriju i formule koje sami slažemo i crtamo
+   - izvornu sliku samo ako je fotografija, umjetničko djelo, povijesni izvor ili karikatura
+   - bodove za svako pitanje i podzadatak iz službene knjižice ili ključa, sa zapisanim izvorom i zbrojem jednakim službenom ukupnom broju
+
+   Slika cijelog zadatka ne prikazuje se učeniku. Prvo se dovršavaju ispiti 2020.–2026., zatim stariji po istom mjerilu.
 2. **Tri stanja predmeta:** „u izradi”, „spremno za nastavnika”, „odobreno za objavu”. Čekanje nastavnika ne zaustavlja rad na drugom već odobrenom predmetu.
 3. **Ogledno poglavlje i ogledni ispit ima svaki predmet.** Vlasnik ih odobrava na mobitelu prije ostatka predmeta. Zamjenjuje raniju dopunu o jednom poglavlju po obitelji.
 4. **JSON ima mjesto za crteže, formule, zvuk i interaktivne dijelove.** Izrađuju se kao zajedničke komponente i pozivaju imenom.
