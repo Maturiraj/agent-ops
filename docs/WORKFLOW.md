@@ -46,7 +46,7 @@ Jednom se dogovori sve iz dokumenta [Zajednički temelj](ZAJEDNICKI-TEMELJ.md). 
 | pravila, workflow, kartice, nacrti | `agent-ops` | javno |
 | katalozi, planovi, veze zadatka i ishoda, stanje, praznine | `podaci` | javno, bez teksta pitanja i bez rješenja |
 | doslovna pitanja, odgovori, bodovi, stare HTML skripte | `ispitna-baza` | privatno |
-| izvorni PDF-ovi i snimke | poveznica i otisak u `podaci` | izvor je na ncvvo.hr |
+| izvorni PDF-ovi i snimke | poveznica i otisak u `podaci`, datoteke u zasebnim repozitorijima | poveznice javno, datoteke privatno |
 | gradivo za učenika | `skripte`, `sadrzaj` | javno |
 | kod ispita | `ispiti` | javno |
 
