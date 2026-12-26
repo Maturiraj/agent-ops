@@ -77,6 +77,13 @@ Alati: pokrivenost (Python), slaganje (Node), provjera sadržaja (Node) i probno
    - bodove za svako pitanje i podzadatak iz službene knjižice ili ključa, sa zapisanim izvorom i zbrojem jednakim službenom ukupnom broju
    - **Formule su doslovne:** uspravni razlomak ostaje uspravan, kosi kosi, a mješoviti broj mješovit. Ništa se ne krati, ne preslaguje i ne pretvara u drugi zapis. Skripta uspoređuje zapis s PDF-om, a razlike idu na popis za pregled. Font smije biti naš.
    - **Vrsta zadatka** određuje se skriptom iz ponuda, ključa, upute i bodova. Nepoznata ili nesigurna vrsta ide na popis.
+   - **Raspored otvorenih zadataka** (odobren 26. 12. 2026.):
+     - kratki odgovor: tekst, prikaz, bodovi i crta za upis; natpis „Odgovor:” samo ako ga ima knjižica
+     - zadatak s postupkom: posebno polje za postupak, s napomenom da se ne boduje automatski, i posebno polje za odgovor
+     - crtanje: polje za crtanje i gumb „Obriši crtež”
+     - pisani sastav, sažetak i esej: upute, polazni tekst koji se može sklopiti, izvor, smjernice, polje za pisanje i broj riječi
+
+     Boje i ukrasi nisu dio ove odluke, završni izgled radi se na kraju.
 
    Slika cijelog zadatka ne prikazuje se učeniku. Prvo se dovršavaju ispiti 2020.–2026., zatim stariji po istom mjerilu.
 2. **Tri stanja predmeta:** „u izradi”, „spremno za nastavnika”, „odobreno za objavu”. Čekanje nastavnika ne zaustavlja rad na drugom već odobrenom predmetu.
