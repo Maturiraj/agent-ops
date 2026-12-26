@@ -1,6 +1,6 @@
 # Dogovor za šest zajedničkih tema
 
-**Stanje: prijedlog.** Vrijedi kad ga vlasnik odobri. Do tada se po njemu ne programira.
+**Stanje: odobreno 26. 12. 2026.** Programiranje počinje tek kad vlasnik kaže da se nakon podataka prelazi na kod.
 
 Učenik ništa od ovoga ne vidi. Dogovor određuje kako se podaci spremaju i računaju, a izgled, tok i vježbe ostaju vlastiti svakom predmetu. Polazi od onoga što već postoji u otvorenim PR-ovima, da se ne radi ispočetka.
 

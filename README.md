@@ -28,7 +28,7 @@ Hrvatski, matematika i engleski uzor su za kvalitetu i opseg funkcija, ne predlo
 |---|---|
 | [Workflow predmeta](docs/WORKFLOW.md) | koraci, dokazi, odobrenja i gdje se što sprema |
 | [Zajednički temelj](docs/ZAJEDNICKI-TEMELJ.md) | što se dogovara jednom, prije prvog predmeta |
-| [Dogovor za šest tema](docs/DOGOVOR-ZAPISI.md) | zapis ispita i poglavlja, bodovanje, napredak, prijava predmeta i kvizovi, prijedlog |
+| [Dogovor za šest tema](docs/DOGOVOR-ZAPISI.md) | zapis ispita i poglavlja, bodovanje, napredak, prijava predmeta i kvizovi, odobreno |
 | [Što arhitektura još treba](docs/ARHITEKTURA.md) | popis rupa i redoslijed, prijedlog |
 | [Stanje rada](docs/STANJE-RADA.md) | svi otvoreni PR-ovi i grane, da se ništa ne izgubi |
 | [Kartice predmeta](predmeti/README.md) | način rada, posebni koraci i stanje za svih 28 predmeta |
@@ -45,6 +45,7 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 26. 12. 2026. | Dogovor za šest zajedničkih tema je odobren. Nakon ispravka službenog ključa bodovi se ponovno računaju i učenik dobiva obavijest. U usporedbu s drugima ulaze samo automatski bodovi. | |
 | 26. 12. 2026. | Sve što sesije naprave sprema se na GitHub, i kad nije dovršeno. Povjerljivo ide samo u privatni repozitorij. | |
 | 26. 12. 2026. | Workflow predmeta je odobren. | |
 | 26. 12. 2026. | Prije izrade svaki predmet ima vlastiti workflow, zajednički dijelovi su usklađeni, a svi podaci su na GitHubu. | |
