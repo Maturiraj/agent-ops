@@ -48,6 +48,7 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 26. 12. 2026. | Interaktivni dijelovi izrađuju se jednom, kao zajedničke komponente za ispite i skripte. Prvo crtež i graf s klizačima, samo kao nacrti PR-ova. [Plan](docs/PLAN-INTERAKTIVNO.md) | – |
 | 26. 12. 2026. | Crteži u ispitima i skriptama su interaktivni: dodir, povećanje, pomicanje i okretanje. Boje su iste u svim predmetima. [Pravila crtanja](docs/PRAVILA-CRTEZA.md#boje) | – |
 | 26. 12. 2026. | Crteže iz službenog PDF-a precrtava skripta, identično izvorniku. Ništa se ne crta slobodno. [Pravila crtanja](docs/PRAVILA-CRTEZA.md) | ručno crtanje prema izrezu |
 | 26. 12. 2026. | Crteži iz matematičkog simulatora uzor su za crteže u svim predmetima. [Pravila crtanja](docs/PRAVILA-CRTEZA.md) | – |
