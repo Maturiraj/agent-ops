@@ -30,7 +30,7 @@ Pregled od 26. 12. 2026. Stanje je očitano iz koda (`app` na `plan/v1-integraci
 | 12 | Probno okruženje | nepoznato | odvojena adresa i baza za probu svakog izdanja |
 | 13 | Kopija i vraćanje baze | nepoznato | redovita kopija i jednom isprobano vraćanje |
 | 14 | Kvarovi | dojava je u izradi | upozorenje vlasniku kad padne prijava, ispit ili naplata |
-| 15 | Stranice za pogrešku | nisu nađene | vlastita stranica za kvar i za nepostojeću adresu |
+| 15 | Stranice za pogrešku | nađena je samo jedna, za poglavlja hrvatskog | vlastita stranica za kvar i za nepostojeću adresu |
 | 16 | Pravne stranice | nisu nađene | uvjeti, privatnost i podaci izdavača, pregledao pravnik |
 | 17 | Tražilice | karta stranica nije nađena | karta stranica i opisi za besplatna poglavlja |
 | 18 | Opterećenje | nije mjereno | proba za svibanj i lipanj, kad svi vježbaju istodobno |
