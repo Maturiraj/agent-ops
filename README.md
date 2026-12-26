@@ -48,6 +48,7 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 26. 12. 2026. | Crteže iz službenog PDF-a precrtava skripta, identično izvorniku. Ništa se ne crta slobodno. [Pravila crtanja](docs/PRAVILA-CRTEZA.md) | ručno crtanje prema izrezu |
 | 26. 12. 2026. | Crteži iz matematičkog simulatora uzor su za crteže u svim predmetima. [Pravila crtanja](docs/PRAVILA-CRTEZA.md) | – |
 | 26. 12. 2026. | Svaki zadatak ima cijeli tekst, sve priloge i bodove. Tablice, grafove, sheme, geometriju i formule sami crtamo; izvorna slika ostaje samo za fotografije, umjetnička djela, povijesne izvore i karikature. [Pravilo](docs/PRAVILA-SKRIPTE-I-ISPITI.md#b-prihvaćene-dopune) | prikaz starijih zadataka kao slike (26. 12.) |
 | 26. 12. 2026. | Odgovori i bodovi strogo se provjeravaju za sve godine. Tekst zadataka prvo se dovršava za 2020.–2026., a u starijim ispitima s lošim tekstom prikazuje se slika zadatka (**slika zadatka zamijenjena istoga dana**). | dotjerivanje teksta za sve rokove odjednom |
