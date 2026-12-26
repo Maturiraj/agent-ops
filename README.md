@@ -36,7 +36,7 @@ Hrvatski, matematika i engleski uzor su za kvalitetu i opseg funkcija, ne predlo
 | [Što je zajedničko, a što vlastito](docs/ZAJEDNICKO-I-VLASTITO.md) | granica između aplikacije i predmeta, prijedlozi po predmetu |
 | [Plan po predmetima](docs/PLAN-PO-PREDMETIMA.md) | koraci, podjela posla i predložak analize |
 | [Otvoreni uvjeti](docs/OTVORENI-UVJETI.md) | što se smije uključiti i kada |
-| [Plan funkcija](docs/PLAN-FUNKCIJA.md) | što svaka funkcija danas radi i kako je poboljšati, prijedlog |
+| [Plan funkcija](docs/PLAN-FUNKCIJA.md) | što svaka funkcija danas radi, redoslijed i razrada 53 funkcije |
 | [Nove ideje](docs/PLAN-NOVE-IDEJE.md) | odobrene ideje za kasnije |
 | [Game Mode](game-mode/PLAN-IGARA.md) | plan igara |
 
@@ -46,6 +46,7 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 26. 12. 2026. | [Plan funkcija](docs/PLAN-FUNKCIJA.md) je odobren i počinju popravci malih kvarova, bez spajanja. Osam AI agenata i dnevni pojmovi se izostavljaju. Roditelji dobivaju osnovni uvid besplatno, a tjedne izvještaje uz Pro. AI objašnjenje uz pitanje broji se u 150 poruka. | roditeljski portal samo uz Pro |
 | 26. 12. 2026. | Usporedno s podacima pregledavaju se funkcije cijele aplikacije i izrađuje plan poboljšanja. Izgled cijele aplikacije radi se tek na kraju. | |
 | 26. 12. 2026. | Dogovor za šest zajedničkih tema je odobren. Nakon ispravka službenog ključa bodovi se ponovno računaju i učenik dobiva obavijest. U usporedbu s drugima ulaze samo automatski bodovi. | |
 | 26. 12. 2026. | Sve što sesije naprave sprema se na GitHub, i kad nije dovršeno. Povjerljivo ide samo u privatni repozitorij. | |

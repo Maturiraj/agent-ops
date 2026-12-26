@@ -1,6 +1,6 @@
 # Plan funkcija aplikacije
 
-Stanje: **prijedlog**, čeka vlasnika. Temelji se na pregledu koda 21 modula 26. 12. 2026. (glavne grane). Izgleda ovdje namjerno nema: dolazi na kraju, za sve odjednom.
+Stanje: **odobren** 26. 12. 2026., zajedno s četiri odluke na dnu. Detaljna razrada s novim idejama je **prijedlog** i čeka vlasnika. Temelji se na pregledu koda 21 modula 26. 12. 2026. (glavne grane). Izgleda ovdje namjerno nema: dolazi na kraju, za sve odjednom.
 
 Kako čitati: **provjereno** znači da je nalaz potvrđen u kodu drugim čitanjem. **Prema pregledu** znači da ga prije izrade treba potvrditi autor zadatka. Veličina: S do pola dana, M jedan do dva dana, L više dana rada jedne sesije. Sigurnosne pojedinosti ne pišu se u javni repozitorij.
 
@@ -10,6 +10,54 @@ Kako čitati: **provjereno** znači da je nalaz potvrđen u kodu drugim čitanje
 2. Napredak je razasut: dio na računu, dio samo u pregledniku. Zato se brojke na raznim ekranima ne slažu. **To je prvi veliki posao, jer o njemu ovise početni ekrani, plan učenja, ploča i roditelji.**
 3. Nekoliko funkcija obećava nešto što ne radi. Takve se popravljaju ili uklanjaju prije lansiranja.
 4. Dio popravaka već čeka u otvorenim PR-ovima. Ne radimo ih ponovno.
+
+## Razrada po funkcijama (prijedlog)
+
+Za svaku od 53 funkcije piše cilj za učenika, tijek korak po korak, dvije do četiri ideje, što dobiva koji plan i kad je gotova.
+
+| Područje | Dokument |
+|---|---|
+| Skripte i učenje | [1-skripte.md](funkcije/1-skripte.md) |
+| Ispiti i vježbanje | [2-ispiti.md](funkcije/2-ispiti.md) |
+| Napredak, plan učenja i igra | [3-napredak-plan-igra.md](funkcije/3-napredak-plan-igra.md) |
+| Upisi, prijemni i termini | [4-upisi.md](funkcije/4-upisi.md) |
+| Račun, roditelji, naplata i AI | [5-racun-roditelji-ai.md](funkcije/5-racun-roditelji-ai.md) |
+
+### Pet ideja na kojima stoji cijela aplikacija
+
+1. **Povrat bodova.** Ispit pokaže gdje su bodovi izgubljeni, otvori točan dio skripte, provjeri razumijevanje i vrati učenika na isti zadatak. Svi moduli govore o bodovima, ne o postocima.
+2. **Odluka do 15. veljače 2027.** Do tada traje prijava ispita ljetnog roka. Učenik na jednom mjestu vidi koje studije mu izbor predmeta i razine zatvara i koju razinu realno može položiti.
+3. **Sačuvani rokovi.** Skripta, igra, pretraga i AI ne pokazuju zadatke iz roka koji učenik još nije riješio. Najnoviji rok čuva se za generalnu probu.
+4. **Jedno ponavljanje.** Pogreška iz ispita, skripte ili igre ide u isti popis, prema datumu ispita. Prvo dolazi ono u što je učenik bio siguran, a pogriješio je.
+5. **Pošteno „ne znam”.** Neprovjerena tema, neocijenjen esej i procjena upisa uvijek su označeni. Aplikacija nikad ne prikazuje lažnu sigurnost.
+
+### Što se izostavlja ili spaja
+
+- /pro i /pretplata u jednu stranicu, a tri stranice roditeljskog portala u jednu
+- četiri oblika vježbanja u jedan
+- medicinar i prijemni u „Moj cilj”
+- bodovi, razine i niz dana u kontrolnom popisu te ručni upis sati i raspoloženja
+
+### Odluke koje čekaju vlasnika
+
+| # | Pitanje | Preporuka |
+|---|---|---|
+| 1 | Koji ispit dobiva gost? Sada je odobren najnoviji ljetni rok. | Prethodni ljetni rok, da najnoviji ostane za generalnu probu. |
+| 2 | Teče li vrijeme nakon izlaska iz ispita? | Da, isto u svim predmetima. |
+| 3 | Prikazuje li se ocjena dok esej nije ocijenjen? | Ne, nego osvojeni bodovi i mogući raspon. |
+| 4 | Je li ispit koji je gost već riješio na računu službeni? | Ne, vodi se kao vježba. |
+| 5 | Što od pogrešaka ostaje besplatno? | Službeni odgovor, točno ili netočno i drugi pokušaj. Objašnjenja i popravni krug su Standard. |
+| 6 | Što od plana učenja dobiva besplatan račun? | Tekući tjedan. Cijeli plan i prilagodba uz Standard. |
+| 7 | Niz dana ili tjedni ritam? | Tjedni ritam koji učenik sam odabere. |
+| 8 | Što s atlasom, bilješkama i kvizovima u skripti? | Atlas spojiti s formulama, sve troje svim računima. |
+| 9 | Kojim redom dolaze formule studija? Potvrđeno ih je 27 od 333. | Prvo 30 najtraženijih studija. |
+| 10 | Medicinar i zadaci za prijemne? | Početi s Medicinom Zagreb i autorskim zadacima. Prošli službeni zadaci samo uz dopuštenje fakulteta. |
+| 11 | Što se u upisima sprema po planu? | Jedan cilj besplatno, popis i „što ako” u Standardu, usporedbe i varijante u Pro. |
+| 12 | Koliko djece u obitelji dobiva AI iz jednog Pro plana? | Jedno odabrano dijete. |
+| 13 | Što kad naplata ne uspije? | Pristup ostaje sedam dana uz dvije poruke, zatim račun postaje besplatan, a rad ostaje. |
+| 14 | Smije li se učiti prije potvrde e-pošte? | Da, u opsegu gosta. |
+| 15 | Uvodni ekran? | Zamijeniti ga jednim ispitnim pitanjem. Gost pritom vidi je li odgovorio točno. |
+| 16 | Podsjetnici na učenje? | Samo kad ih učenik uključi, najviše jednom dnevno. |
 
 ## Početni ekran skripti
 
@@ -53,7 +101,7 @@ Kako čitati: **provjereno** znači da je nalaz potvrđen u kodu drugim čitanje
 | Oznaka „Svladano” u vježbama hrvatskog | provjereno: nestaje kad učenik nastavi pisati | sačuvati oznaku pri svakom spremanju | S |
 | Ponuda ulomka u PDF-u na stranici hrvatskog | provjereno: traži e-poštu, a ne šalje ništa | ukloniti | S |
 | Stare cijene na stranici hrvatskog | provjereno | spojiti skripte#93 nakon provjere | S |
-| Napredak čitanja | prema pregledu: na računu samo viša matematika | jedan zapis napretka za sva poglavlja | M |
+| Napredak čitanja | provjereno: nijedno poglavlje ne sprema napredak na račun, ni viša matematika | jedan zapis napretka za sva poglavlja | M |
 | Kratki kvizovi | prema pregledu: rezultat se ne sprema | spremiti rezultat po poglavlju | S |
 | Bilješke i označavanje | prema pregledu: ne postoje | nakon lansiranja | M |
 | Stari preglednik hrvatskog (oko 3900 redaka) | prema pregledu: ne koristi se | potvrditi i obrisati | S |
@@ -133,6 +181,7 @@ Svaka faza počinje kad je vlasnik odobri. Podaci o ispitima i dalje imaju predn
 |---|---|---|
 | **1. Mali kvarovi i lažna obećanja** | sve označeno S što nema otvoren PR | ničemu |
 | **2. Ono što je već napravljeno** | cijene, račun, pragovi i predmeti iz otvorenih PR-ova, po skupinama | pregledu svakog PR-a; dio traži izmjenu baze |
+| **Uz rok 15. 2. 2027.** | formule za 30 studija, izbor razine i predmeta, kalendar ispita | službenim formulama; radi se čim se oslobodi sesija s podataka |
 | **3. Jedan napredak** | zajednički zapis čitanja, kvizova, ispita i niza dana na računu | odobrenom dogovoru za zapise i izmjeni baze |
 | **4. Ispiti** | hrvatski, zajednički početak ispita, matematika, usporedba s drugima | bazi pitanja |
 | **5. Početni ekrani i plan učenja** | nastavak, rezultati, pretraga, prijelaz s ispita na skriptu, raspored sati | fazama 3 i 4 |
@@ -143,11 +192,11 @@ Faze 1 i 2 mogu teći usporedno s unosom podataka jer diraju druge repozitorije.
 
 **Štednja:** traženje i popisi idu na manji model, a svaki se nalaz potvrđuje u kodu prije izrade. U ovom su pregledu dva od važnijih nalaza bila netočna ili zastarjela, pa izrada izravno iz takvog popisa nije dopuštena.
 
-## Odluke koje trebaju vlasnika
+## Odobrene odluke
 
-| Pitanje | Preporuka |
+| Pitanje | Odluka |
 |---|---|
 | Osam AI agenata | izostaviti, ostaje jedan AI profesor |
 | Dnevni pojmovi | izostaviti, ne prikazuju se nigdje |
-| Roditeljski portal | cjenik kaže samo Pro; preporuka je osnovni uvid besplatno, a tjedni izvještaji uz Pro |
+| Roditeljski portal | osnovni uvid besplatno, a tjedni izvještaji uz Pro |
 | AI objašnjenje uz pitanje | brojati ga u 150 poruka mjesečno |
