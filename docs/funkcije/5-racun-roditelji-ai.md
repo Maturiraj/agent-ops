@@ -228,7 +228,9 @@ Područje: moduli racuni, pretplate, roditelji, naslovnica, preloader, ai-profes
 3. **Učenik prvi vidi.** Izvještaj roditelju, promjena bodova i kraj pristupa prvo se pokazuju učeniku, jasno i prije učinka na druge.
 4. **Provjereno jednom, korisno svima.** Provjereno objašnjenje koristi Standard, AI razgovor i tjedna poruka. Prijava pogreške povlači ga odjednom sa svih mjesta.
 
-## Odluke za vlasnika
+## Odluke
+
+Vlasnik je 26. 12. 2026. prihvatio sve preporuke u nastavku. Izrada počinje nakon ispita i skripti.
 
 1. **Koliko AI-ja ima obiteljski Pro?** Danas najbolji plan jednog člana vrijedi za sve, do četiri učenika, a trošak može narasti na 12 € mjesečno uz uplatu od 9,99 €. Preporuka: jedan Pro daje AI jednom odabranom učeniku; ostala djeca zadržavaju svoje planove.
 2. **Što se događa kad naplata ne uspije?** Preporuka: pristup ostaje sedam dana, uz poruku prvi i peti dan. Nakon toga račun postaje besplatan, a sav rad ostaje.

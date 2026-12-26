@@ -1,6 +1,6 @@
 # Upisi: kalkulator, prijemni, medicinar i termini
 
-Stanje: **prijedlog**, 26. 12. 2026. Kod je pročitan na glavnim granama, a otvoreni PR-ovi uzeti su u obzir.
+Stanje: **odobreno** 26. 12. 2026. Kod je pročitan na glavnim granama, a otvoreni PR-ovi uzeti su u obzir.
 
 **Glavna misao.** Učenik ne treba četiri alata, nego jedan odgovor: „Što želim upisati, koliko mi nedostaje i što da radim ovaj tjedan?” Danas isti učenik bodove upisuje na dva mjesta, cilj bira na tri, a kalkulator i prijemni isti rezultat mogu nazvati drukčije. Zato je prvi posao jedan popis studija, jedan izračun i jedan zapis cilja. Ostalo se gradi na tome.
 
@@ -246,7 +246,9 @@ Stanje: **prijedlog**, 26. 12. 2026. Kod je pročitan na glavnim granama, a otvo
 | uz lansiranje | putovi do praga, provjerena procjena, usporedba s razlikama, prijemni za Medicinu Zagreb |
 | kasnije | ostali prijemni, veza na pojedine zadatke, raspon pragova kroz više godina |
 
-## Odluke za vlasnika
+## Odluke
+
+Vlasnik je 26. 12. 2026. prihvatio sve preporuke u nastavku. Izrada počinje nakon ispita i skripti.
 1. **Kojim redom dolaze formule za 306 studija?** Preporuka: prvo 30 najtraženijih studija, zatim po broju zahtjeva učenika. Uvjeti (predmeti i razina) unose se prije cijele formule. To je najveći posao ovog područja, ali bez njega Standard „svi studiji” znači samo popis pragova.
 2. **Medicinar kao zaseban dio ili dio prijemnih?** Preporuka: spojiti u „Moj cilj” i početi samo s Medicinom Zagreb. Ljestvicu i AI anketu izostaviti.
 3. **Odakle zadaci za prijemni?** Preporuka: autorski zadaci prema službenom opisu, a prošli službeni samo uz pisano dopuštenje fakulteta. Izrada i stručna provjera su novi trošak rada. Dok ih nema, Pro ne smije reklamirati pripremu kao gotovu.

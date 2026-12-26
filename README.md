@@ -8,6 +8,8 @@ Jedno mjesto za pravila koja trenutačno vrijede. Svaka sesija čita ovu stranic
 
 Redoslijed: podaci → zajednički temelj → analiza predmeta → nacrt i izgled s vlasnikom → ogled → izrada → pregled nastavnika → objava.
 
+Ostale funkcije aplikacije ([plan](docs/PLAN-FUNKCIJA.md)) rade se tek kad ispiti i skripte rade.
+
 ## Glavno načelo
 
 **Svaki predmet je aplikacija za sebe.** Skripta i ispit svakog predmeta imaju vlastitu logiku, dijelove, vježbe i izgled, prema gradivu i stvarnoj maturi iz tog predmeta. Predmeti ne smiju izgledati kao isti predložak u drugoj boji.
@@ -46,6 +48,7 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 26. 12. 2026. | Prihvaćen je cijeli [plan funkcija](docs/PLAN-FUNKCIJA.md): sve 53 funkcije, sve ideje i svih 16 odluka. Izrađuje se sve, ali tek nakon ispita i skripti. Prvo mora raditi osnovno, uz malu potrošnju tokena. | ispit gosta: prethodni ljetni rok umjesto najnovijeg; početak popravaka malih kvarova |
 | 26. 12. 2026. | [Plan funkcija](docs/PLAN-FUNKCIJA.md) je odobren i počinju popravci malih kvarova, bez spajanja. Osam AI agenata i dnevni pojmovi se izostavljaju. Roditelji dobivaju osnovni uvid besplatno, a tjedne izvještaje uz Pro. AI objašnjenje uz pitanje broji se u 150 poruka. | roditeljski portal samo uz Pro |
 | 26. 12. 2026. | Usporedno s podacima pregledavaju se funkcije cijele aplikacije i izrađuje plan poboljšanja. Izgled cijele aplikacije radi se tek na kraju. | |
 | 26. 12. 2026. | Dogovor za šest zajedničkih tema je odobren. Nakon ispravka službenog ključa bodovi se ponovno računaju i učenik dobiva obavijest. U usporedbu s drugima ulaze samo automatski bodovi. | |

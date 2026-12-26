@@ -283,7 +283,9 @@ Područje: modul `ispiti`, 13 funkcija. Stanje je provjereno čitanjem koda 26. 
 3. **Dostupni bodovi kao zajednički jezik.** Rezultat, statistika, plan i kalkulator govore o istim bodovima. Prednost dobiva predmet i tema koji najviše pomažu odabranom studiju.
 4. **Ispravak koji stigne do svih.** Prijava mijenja zadatak, bodove, usporedbu i lekciju. Učenik dobiva jednu poruku s razlogom.
 
-## Odluke za vlasnika
+## Odluke
+
+Vlasnik je 26. 12. 2026. prihvatio sve preporuke u nastavku. Izrada počinje nakon ispita i skripti.
 
 1. **Teče li sat nakon izlaska iz ispita?** Preporuka: da, isto u svim predmetima. Jedna prijavljena stanka do 15 minuta može se dodati kasnije, uz oznaku i bez usporedbe.
 2. **Ako gost riješi ispit pa otvori račun, je li sljedeća predaja istog ispita službena?** Preporuka: ne. Zadaci su već viđeni, pa je taj rok na računu vježba. Zato ispit gosta ne smije biti najnoviji rok.

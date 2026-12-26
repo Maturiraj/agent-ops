@@ -1,6 +1,6 @@
 # Skripte, atlas i formule: razrada funkcija
 
-Stanje koda: glavne grane 26. 12. 2026. Moduli: `skripte`, `atlas`, `formule`. Ovo je prijedlog i čeka vlasnika. Izgled se ovdje ne spominje.
+Stanje koda: glavne grane 26. 12. 2026. Moduli: `skripte`, `atlas`, `formule`. Odobreno 26. 12. 2026. Izgled se ovdje ne spominje.
 
 **Glavna misao:** skripta danas završava kad učenik dođe do dna stranice. Treba završiti kad gradivo zna i drugi dan, bez gledanja u tekst. Zato svako poglavlje ima isti trag na računu: otvoreno, provjereno, zapamćeno.
 
@@ -230,7 +230,9 @@ Samo čitanje nikad ne daje „zapamćeno”. Predmet sam bira kako stanje prika
 
 **Redoslijed izrade:** stalne adrese i zapis napretka, spremanje kviza, popis sa stanjem i početni ekran, veza s ispitom, ponavljanje, pretraga, bilješke. Bez prva dva koraka ostalo se ne može napraviti dobro.
 
-## Odluke za vlasnika
+## Odluke
+
+Vlasnik je 26. 12. 2026. prihvatio sve preporuke u nastavku. Izrada počinje nakon ispita i skripti.
 
 | Pitanje | Preporuka |
 |---|---|

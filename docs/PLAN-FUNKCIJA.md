@@ -1,6 +1,6 @@
 # Plan funkcija aplikacije
 
-Stanje: **odobren** 26. 12. 2026., zajedno s četiri odluke na dnu. Detaljna razrada s novim idejama je **prijedlog** i čeka vlasnika. Temelji se na pregledu koda 21 modula 26. 12. 2026. (glavne grane). Izgleda ovdje namjerno nema: dolazi na kraju, za sve odjednom.
+Stanje: **odobren** 26. 12. 2026., zajedno s četiri odluke na dnu. Razrada svih 53 funkcija, sve njezine ideje i 16 odluka **prihvaćeni su u cijelosti** istog dana. Izrađuje se sve, ali tek nakon ispita i skripti (vidi [Redoslijed](#redoslijed)). Temelji se na pregledu koda 21 modula 26. 12. 2026. (glavne grane). Izgleda ovdje namjerno nema: dolazi na kraju, za sve odjednom.
 
 Kako čitati: **provjereno** znači da je nalaz potvrđen u kodu drugim čitanjem. **Prema pregledu** znači da ga prije izrade treba potvrditi autor zadatka. Veličina: S do pola dana, M jedan do dva dana, L više dana rada jedne sesije. Sigurnosne pojedinosti ne pišu se u javni repozitorij.
 
@@ -11,7 +11,7 @@ Kako čitati: **provjereno** znači da je nalaz potvrđen u kodu drugim čitanje
 3. Nekoliko funkcija obećava nešto što ne radi. Takve se popravljaju ili uklanjaju prije lansiranja.
 4. Dio popravaka već čeka u otvorenim PR-ovima. Ne radimo ih ponovno.
 
-## Razrada po funkcijama (prijedlog)
+## Razrada po funkcijama (odobreno)
 
 Za svaku od 53 funkcije piše cilj za učenika, tijek korak po korak, dvije do četiri ideje, što dobiva koji plan i kad je gotova.
 
@@ -38,11 +38,11 @@ Za svaku od 53 funkcije piše cilj za učenika, tijek korak po korak, dvije do �
 - medicinar i prijemni u „Moj cilj”
 - bodovi, razine i niz dana u kontrolnom popisu te ručni upis sati i raspoloženja
 
-### Odluke koje čekaju vlasnika
+### Odluke o funkcijama (odobreno 26. 12. 2026.)
 
-| # | Pitanje | Preporuka |
+| # | Pitanje | Odluka |
 |---|---|---|
-| 1 | Koji ispit dobiva gost? Sada je odobren najnoviji ljetni rok. | Prethodni ljetni rok, da najnoviji ostane za generalnu probu. |
+| 1 | Koji ispit dobiva gost? Prije je bio odobren najnoviji ljetni rok. | Prethodni ljetni rok, da najnoviji ostane za generalnu probu. |
 | 2 | Teče li vrijeme nakon izlaska iz ispita? | Da, isto u svim predmetima. |
 | 3 | Prikazuje li se ocjena dok esej nije ocijenjen? | Ne, nego osvojeni bodovi i mogući raspon. |
 | 4 | Je li ispit koji je gost već riješio na računu službeni? | Ne, vodi se kao vježba. |
@@ -175,20 +175,24 @@ Za svaku od 53 funkcije piše cilj za učenika, tijek korak po korak, dvije do �
 
 ## Redoslijed
 
-Svaka faza počinje kad je vlasnik odobri. Podaci o ispitima i dalje imaju prednost i ne čekaju ovaj plan.
+Odluka vlasnika 26. 12. 2026.: izrađuje se cijeli plan, ali prvo mora raditi ono osnovno. Ispiti i skripte imaju prednost, a ostale funkcije dolaze nakon njih.
 
-| Faza | Sadržaj | Ovisi o |
+| Korak | Sadržaj | Počinje kad |
 |---|---|---|
-| **1. Mali kvarovi i lažna obećanja** | sve označeno S što nema otvoren PR | ničemu |
-| **2. Ono što je već napravljeno** | cijene, račun, pragovi i predmeti iz otvorenih PR-ova, po skupinama | pregledu svakog PR-a; dio traži izmjenu baze |
-| **Uz rok 15. 2. 2027.** | formule za 30 studija, izbor razine i predmeta, kalendar ispita | službenim formulama; radi se čim se oslobodi sesija s podataka |
-| **3. Jedan napredak** | zajednički zapis čitanja, kvizova, ispita i niza dana na računu | odobrenom dogovoru za zapise i izmjeni baze |
-| **4. Ispiti** | hrvatski, zajednički početak ispita, matematika, usporedba s drugima | bazi pitanja |
-| **5. Početni ekrani i plan učenja** | nastavak, rezultati, pretraga, prijelaz s ispita na skriptu, raspored sati | fazama 3 i 4 |
-| **6. AI** | iznos, povijest, odgovori iz gradiva s izvorom | skriptama i odobrenju troška |
-| **7. Izgled** | cijela aplikacija odjednom | svemu iznad |
+| **1. Podaci** | pitanja, odgovori i ključevi svih predmeta | u tijeku |
+| **2. Ispiti i skripte** | svi predmeti rade od početka do kraja: rješavanje, bodovanje, rezultat, čitanje i vježbe, uz zajednički zapis napretka koji im treba | podaci predmeta su provjereni |
+| **3. Osnovno bez kvarova** | mali kvarovi, lažna obećanja i već napravljeni PR-ovi, po skupinama | ispiti i skripte rade |
+| **4. Funkcije iz razrade** | početni ekrani, ponavljanje, povrat bodova, plan učenja, upisi, igra, roditelji i račun | korak 3 je gotov |
+| **5. AI** | iznos, povijest, odgovori iz gradiva s izvorom | skripte su gotove i trošak je odobren |
+| **6. Izgled** | cijela aplikacija odjednom | sve iznad |
 
-Faze 1 i 2 mogu teći usporedno s unosom podataka jer diraju druge repozitorije. Za svaku fazu vrijedi: jedan autor po modulu, neovisan pregled za prava, naplatu i osobne podatke, provjera na 375 i 1280 px te na računu bez plana, Standard i Pro.
+- Do koraka 3 ne otvara se novi posao na funkcijama. Popravci napravljeni 26. 12. čekaju kao nacrti PR-ova.
+- Usporedno se smije raditi samo ono što ne usporava ispite i skripte i ne troši puno tokena.
+- Sastavni dijelovi ispita i skripti iz razrade, npr. spremanje odgovora i kviza, rade se u koraku 2, da se isti kod ne mijenja dvaput.
+- Pomoć pri izboru predmeta i razine korisna je do 15. 2. 2027., kad završava prijava mature. Ako korak 2 dotad nije gotov, vlasnik odlučuje radi li se ranije.
+- Spajanje, objava, naplata i AI trošak i dalje traže zasebno odobrenje.
+
+Za svaki korak vrijedi: jedan autor po modulu, neovisan pregled za prava, naplatu i osobne podatke, provjera na 375 i 1280 px te na računu bez plana, Standard i Pro.
 
 **Štednja:** traženje i popisi idu na manji model, a svaki se nalaz potvrđuje u kodu prije izrade. U ovom su pregledu dva od važnijih nalaza bila netočna ili zastarjela, pa izrada izravno iz takvog popisa nije dopuštena.
 

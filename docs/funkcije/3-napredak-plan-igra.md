@@ -1,6 +1,6 @@
 # Napredak, plan učenja, igra i obavijesti
 
-Stanje: **prijedlog**, čeka vlasnika. Temelji se na čitanju glavnih grana modula `dashboard`, `plan-ucenja`, `checklist`, `game` i `server` te opisa otvorenih PR-ova 26. 12. 2026. Izgleda ovdje nema. „Danas” opisuje glavnu granu, a PR-ovi koji nešto već rješavaju navedeni su pod „Treba prije toga”.
+Stanje: **odobreno** 26. 12. 2026. Temelji se na čitanju glavnih grana modula `dashboard`, `plan-ucenja`, `checklist`, `game` i `server` te opisa otvorenih PR-ova 26. 12. 2026. Izgleda ovdje nema. „Danas” opisuje glavnu granu, a PR-ovi koji nešto već rješavaju navedeni su pod „Treba prije toga”.
 
 **Glavna misao:** učenik ne treba devet alata, nego jedan odgovor na pitanje „što da radim sada i isplati li se”. Zato svi dijelovi čitaju isti napredak, a svaki zadatak otvara točno ono što treba riješiti.
 
@@ -236,7 +236,9 @@ Postojeći plan (`game-mode/PLAN-IGARA.md`) vrijedi: svjetovi, pokretač, trajan
 3. **Način „ispitni tjedan”.** Sedam dana prije ispita ploča, plan, igra i obavijesti zajedno prelaze na taj predmet: ponavljanje, kartica ispita, bez novog gradiva i bez ponuda plaćenog plana. Povezuje 3, 5, 7, 8 i 9.
 4. **Provjera prije roka prijave.** Do 15. veljače 2027. učenik iz jednog mjesta dobije rezultat po razini, uvjet studija, stavku prijave i podsjetnik. Tu je odluku poslije teško ispraviti. Povezuje 2, 7 i 9 te kalkulator.
 
-## Odluke za vlasnika
+## Odluke
+
+Vlasnik je 26. 12. 2026. prihvatio sve preporuke u nastavku. Izrada počinje nakon ispita i skripti.
 
 | Pitanje | Preporuka |
 |---|---|
