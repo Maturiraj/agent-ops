@@ -4,9 +4,9 @@ Uzor su crteži iz matematičkog simulatora: `content/simulator/mat/` u modulu `
 
 ## Preuzima se iz matematike
 
-1. Crtež je SVG u kodu, a ne slika iz knjižice. Izvorna slika ostaje samo za fotografije, umjetnička djela, povijesne izvore i karikature.
+1. Crtež je SVG u kodu, a ne slika iz knjižice. Izvorna slika ostaje samo za fotografije, umjetnička djela, povijesne izvore, karikature i karte.
    - U realističnoj sjenčanoj ilustraciji, npr. organu ili životinji, sjenčani dio ostaje izvorna slika, a slova, brojeve, nazive i strelice crtamo mi. Slika se ne dorađuje. Graf, shema, tablica, dijagram i linijski crtež crtaju se u cijelosti; kad je dvojbeno, crta se.
-   - Karta ima izvornu sliku kao podlogu, bez promjene boja i granica. Natpise, brojeve, strelice i legendu crtamo mi, na istome mjestu i s istim tekstom. Natpis koji se ne može čisto zamijeniti ostaje izvorni i ide na popis. Stara karta koja je povijesni izvor ostaje cijela izvorna slika.
+   - Karta ostaje cijela izvorna slika, s izvornim natpisima, brojevima, strelicama i legendom. Ne precrtava se i ne dorađuje. Sitni natpisi čitaju se povećanjem na dodir, a podloga je bijela i u tamnoj temi.
 2. Crtež izrađuje skripta iz službenog PDF-a. Ništa se ne crta slobodno, ne dodaje ni ne izostavlja. Oblici, brojevi, slova, odnosi i smjer osi jednaki su izvorniku.
    - Ako je crtež u PDF-u zapisan linijama, skripta preuzima točne linije i oznake.
    - Ako je umetnut kao slika, skripta je pretvara u linije, a oznake se prepisuju na ista mjesta.

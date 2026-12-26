@@ -73,7 +73,7 @@ Alati: pokrivenost (Python), slaganje (Node), provjera sadržaja (Node) i probno
    Zadatak je spreman tek kad ima:
    - cijeli tekst, ponuđene odgovore, upute i polazni tekst
    - tablice, grafove, sheme, geometriju i formule koje sami slažemo i crtamo
-   - izvornu sliku samo ako je fotografija, umjetničko djelo, povijesni izvor ili karikatura, te sjenčani dio realistične ilustracije i podlogu karte ([pravilo](PRAVILA-CRTEZA.md))
+   - izvornu sliku samo ako je fotografija, umjetničko djelo, povijesni izvor, karikatura ili karta, te sjenčani dio realistične ilustracije ([pravilo](PRAVILA-CRTEZA.md))
    - bodove za svako pitanje i podzadatak iz službene knjižice ili ključa, sa zapisanim izvorom i zbrojem jednakim službenom ukupnom broju
    - **Formule su doslovne:** uspravni razlomak ostaje uspravan, kosi kosi, a mješoviti broj mješovit. Ništa se ne krati, ne preslaguje i ne pretvara u drugi zapis. Skripta uspoređuje zapis s PDF-om, a razlike idu na popis za pregled. Font smije biti naš.
    - **Vrsta zadatka** određuje se skriptom iz ponuda, ključa, upute i bodova. Nepoznata ili nesigurna vrsta ide na popis.
