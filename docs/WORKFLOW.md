@@ -27,6 +27,7 @@ Jednom se dogovori sve iz dokumenta [Zajednički temelj](ZAJEDNICKI-TEMELJ.md). 
 - Kad se pokaže greška u ranijem koraku, vraća se na njega i ispravlja izvor, a ne posljedica.
 - Najviše dva predmeta istodobno u koracima 2 do 5. Treći počinje kad jedan prođe korak 5.
 - Istodobno rade najviše četiri sesije: podaci, provjera i dva predmeta.
+- Iznimka dok traje unos ispita: na podacima rade četiri sesije (tri unose, jedna provjerava), a svaki predmet ima jednog autora.
 - Promjena zajedničkog temelja usred izrade traži popis pogođenih predmeta i vlasnikovu odluku.
 
 ## Nacrt predmeta sadržava

@@ -58,6 +58,8 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 | 26. 12. 2026. | Prvo se rade ispiti. Počinje se pregledom postojećeg hrvatskog ispita, da se ništa ne radi dvaput. [Nalaz](docs/ISPIT-HRVATSKI-PREGLED.md) | |
 | 26. 12. 2026. | Hrvatski ispit ostaje, mijenjaju se podaci i bodovanje. Kod za bodovanje hrvatskog na poslužitelju smije se nastaviti, bez spajanja. Ostali kod i dalje stoji. | samo podaci, za taj dio |
 | 26. 12. 2026. | Jezici idu redom: hrvatski do kraja, zajednička mehanika, engleski kao provjera, zatim ostali. Strani jezici polaze od engleskog, a materinski i klasični od hrvatskog. Izgled i zadaci ostaju vlastiti. [Raspored](docs/ISPIT-HRVATSKI-PREGLED.md#temelj-za-ostale-jezike) | |
+| 26. 12. 2026. | Zajednička mehanika ispita polazi od engleskog, a prikaz pitanja i pisanje od hrvatskog. [Usporedba](docs/USPOREDBA-HRV-ENG.md) | |
+| 26. 12. 2026. | Prvi cilj su potpuna pitanja i službeni odgovori za svih 28 predmeta, što prije i što više skriptama. Dok unos traje, na podacima smiju raditi četiri sesije, svaka na svojim predmetima. | najviše dva predmeta istodobno, za unos |
 | 26. 12. 2026. | Spaja samo jedna sesija i samo uz vlasnikovo odobrenje. Objava i promjena baze odobravaju se zasebno. | |
 
 ## Tko mijenja pravila

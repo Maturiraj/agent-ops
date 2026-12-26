@@ -46,4 +46,4 @@ Mehaniku ispita bolje ima engleski, a prikaz pitanja i pisanje hrvatski. Sadrža
 4. Engleski dobiva cijele polazne tekstove iz baze prije nego što postane temelj za strane jezike.
 5. Svaki jezik zadržava svoj izgled, dijelove i bodove.
 
-Udio teksta izmjeren je preklapanjem nizova od pet riječi s bazom ispita na f7bacfa; u službeni tekst ubrojene su i upute uz zadatak. Prijedlog čeka vlasnikovo odobrenje.
+Udio teksta izmjeren je preklapanjem nizova od pet riječi s bazom ispita na f7bacfa; u službeni tekst ubrojene su i upute uz zadatak. Vlasnik je prijedlog odobrio 26. 12. 2026.
