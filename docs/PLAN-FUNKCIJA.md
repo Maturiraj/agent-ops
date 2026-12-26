@@ -173,6 +173,16 @@ Za svaku od 53 funkcije piše cilj za učenika, tijek korak po korak, dvije do �
 | Tjedna poruka | prema pregledu: obuhvaća najviše prvih 1000 korisnika | slati u dijelovima | M |
 | Uređivanje pragova | prema pregledu: ostaje u pregledniku administratora | spremati u bazu s poviješću izmjena | M |
 
+#### Manji trošak AI profesora
+
+Odobreno 26. 12. 2026., izrađuje se kad na red dođe AI.
+
+1. **Gotova objašnjenja uz zadatke.** Učenik prvo dobiva pregledano objašnjenje, bez poziva AI-ja.
+2. **Samo potreban odlomak.** Modelu se šalje odlomak skripte koji odgovara na pitanje, a ne cijelo poglavlje.
+3. **Predmemoriranje.** Stalne upute i kontekst šalju se tako da se ponovno čitanje naplaćuje po nižoj cijeni. Prije uključivanja izmjeri se isplati li se.
+
+Ne koristi se odgovor spremljen za slično pitanje, ni alat koji izbacuje riječi iz upita: jedan broj ili „nije” mijenja točan odgovor. Zadaci i odgovori ostaju na hrvatskom.
+
 ## Redoslijed
 
 Odluka vlasnika 26. 12. 2026.: izrađuje se cijeli plan, ali prvo mora raditi ono osnovno. Ispiti i skripte imaju prednost, a ostale funkcije dolaze nakon njih.

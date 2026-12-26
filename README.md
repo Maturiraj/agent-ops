@@ -48,6 +48,7 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 26. 12. 2026. | Popisi se modelu daju kao tablica, ne kao JSON. Trošak AI profesora smanjuju gotova objašnjenja, slanje samo potrebnog odlomka i predmemoriranje, kad AI dođe na red. [Plan](docs/PLAN-FUNKCIJA.md#manji-trošak-ai-profesora) | |
 | 26. 12. 2026. | Kratki odgovor koji se ne podudara s ključem ne dobiva automatski nulu. Učenik vidi službeni odgovor i sam označi je li imao pravo, a taj se bod vodi kao samoprocjena. [Bodovanje](docs/DOGOVOR-ZAPISI.md#2-bodovanje) | puni bod ili nula za kratki odgovor |
 | 26. 12. 2026. | Zadnji korak podataka je priprema gotovih ispita u privatnoj bazi: čisti crteži, snimke po zadatku, bodovanje otvorenih odgovora, trajanje i dijelovi te jedna skripta za izvoz. Počinje za predmet kad su mu ključevi provjereni. Aplikacija se pritom ne mijenja. | |
 | 26. 12. 2026. | Oznake odgovora iz hrvatskog smiju se iz baze prenijeti u aplikaciju nakon neovisne provjere, kao nacrt PR-a. Tekst pitanja i slike iz baze i dalje se ne prenose. | zabrana prijenosa iz baze, samo za ovaj slučaj |
