@@ -1,6 +1,6 @@
 # Pravila za skripte i ispite
 
-Prvi dio je vlasnikov nalog od 26. 12. 2026. i obvezan je za sve sesije. Drugi dio su prijedlozi dopuna: vrijede tek kad ih vlasnik odobri.
+Prvi dio je vlasnikov nalog od 26. 12. 2026. i obvezan je za sve sesije. Drugi dio su dopune koje je vlasnik prihvatio istoga dana. Treći dio su prijedlozi i ne vrijede dok ih vlasnik ne odobri.
 
 ## A. Vlasnikova pravila
 
@@ -67,15 +67,18 @@ Najviše 10 redaka: što je gotovo, što nije provjereno, što blokira i koja se
 ### Prvi zadatak
 Alati: pokrivenost (Python), slaganje (Node), provjera sadržaja (Node) i probno spajanje (Python). Zatim sociologija: usporedba 12 spojenih poglavlja s `Plan.csv` i `Katalog.csv`. Skripta se ne mijenja, a novi predmeti se ne otvaraju dok Daniel ne odobri novu podjelu.
 
-## B. Prijedlozi dopuna (čekaju odobrenje)
+## B. Prihvaćene dopune
 
 1. **Ispiti imaju vlastita pravila.** Tekst, bodovi, trajanje i prilozi doslovno su iz službene knjižice. Ključ svakog zadatka potvrđuju dva neovisna čitanja. Rješenja su samo na poslužitelju i u privatnom repozitoriju. Djelomični bodovi slijede službeni ključ. Ispit s ijednom nepotvrđenom česticom ne objavljuje se.
 2. **Tri stanja predmeta:** „u izradi”, „spremno za nastavnika”, „odobreno za objavu”. Čekanje nastavnika ne zaustavlja rad na drugom već odobrenom predmetu.
 3. **Ogledno poglavlje po obitelji** (jezici, računski i prirodoslovni, društveni, materinski) odobrava se jednom, s izgledom na mobitelu. Za ostale predmete iste obitelji dovoljno je odobriti podjelu poglavlja i boje.
 4. **JSON ima mjesto za crteže, formule, zvuk i interaktivne dijelove.** Izrađuju se kao zajedničke komponente i pozivaju imenom.
-5. **Postojeća pregledana poglavlja ne prepravljaju se u novi oblik** samo radi oblika. Pretvaraju se skriptom kad ih ionako treba mijenjati.
-6. **Miješanje odgovora ima iznimke:** brojčani niz, kronologija i odgovori poput „ništa od navedenog” zadržavaju redoslijed.
-7. **Autorski kvizovi u skriptama** označeni su kao takvi, a provjera ih uspoređuje sa službenim ispitima. Dopušteni broj se ne povećava.
-8. **Predmet ima vlastitu datoteku za registraciju,** da PR-ovi ne mijenjaju isti popis.
-9. **Promjena kataloga ili ispravak ključa** pokreće ponovnu provjeru samo pogođenih stavki, s datumom i izvorom.
-10. **Objava i baza** nisu dio spajanja: svako izdanje i svaka migracija traže zasebno odobrenje.
+5. **Miješanje odgovora ima iznimke:** brojčani niz, kronologija i odgovori poput „ništa od navedenog” zadržavaju redoslijed.
+6. **Autorski kvizovi u skriptama** označeni su kao takvi, a provjera ih uspoređuje sa službenim ispitima. Dopušteni broj se ne povećava.
+7. **Objava i baza** nisu dio spajanja: svako izdanje i svaka migracija traže zasebno odobrenje.
+
+## C. Prijedlozi (čekaju odobrenje)
+
+1. **Postojeća pregledana poglavlja ne prepravljaju se u novi oblik** samo radi oblika. Pretvaraju se skriptom kad ih ionako treba mijenjati.
+2. **Predmet ima vlastitu datoteku za registraciju,** da PR-ovi ne mijenjaju isti popis.
+3. **Promjena kataloga ili ispravak ključa** pokreće ponovnu provjeru samo pogođenih stavki, s datumom i izvorom.
