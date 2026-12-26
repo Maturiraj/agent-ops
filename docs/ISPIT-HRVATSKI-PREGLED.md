@@ -47,3 +47,14 @@ Bodovanje na poslužitelju za hrvatski (ispiti#18) i bod svima za poništena pit
 3. Redoslijed: potvrđeni podaci, bodovanje na poslužitelju, ispravak ključeva, rokovi 2026., povezivanje, zajednički rezultat.
 
 Vlasnik je smjer odobrio 26. 12. 2026.
+
+## Temelj za ostale jezike
+
+Redoslijed: hrvatski do kraja, izdvajanje zajedničke mehanike, engleski kao provjera da mehanika radi za drugi jezik, zatim ostali.
+
+| Polazi od | Jezici | Što preuzima |
+|---|---|---|
+| engleskog | njemački, francuski, španjolski, talijanski kao strani jezik (TAL) | čitanje, slušanje, pisanje |
+| hrvatskog | srpski, mađarski, češki, talijanski kao materinski (ITA), latinski, grčki | polazni tekst uz skupinu pitanja, a materinski i pisani rad |
+
+Zajednička mehanika su spremanje i nastavak, sat, predaja i bodovanje na poslužitelju. Dijelove, trajanje, vrste zadataka, bodove i izgled svaki jezik uzima iz svojeg kataloga i nacrta.
