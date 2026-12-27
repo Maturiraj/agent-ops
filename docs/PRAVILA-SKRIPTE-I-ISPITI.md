@@ -98,3 +98,14 @@ Alati: pokrivenost (Python), slaganje (Node), provjera sadržaja (Node) i probno
 1. **Postojeća pregledana poglavlja ne prepravljaju se u novi oblik** samo radi oblika. Pretvaraju se skriptom kad ih ionako treba mijenjati.
 2. **Predmet ima vlastitu datoteku za registraciju,** da PR-ovi ne mijenjaju isti popis.
 3. **Promjena kataloga ili ispravak ključa** pokreće ponovnu provjeru samo pogođenih stavki, s datumom i izvorom.
+
+## Ispit po ispit
+
+Odluka vlasnika od 27. 12. 2026. Prvo 2024.–2026. za sve predmete, zatim stariji ispiti.
+
+1. **Upis:** svi podaci jednog ispita, s popisom onoga što nedostaje.
+2. **Crteži i prikaz:** prikazi koji nedostaju i izvoz cijelog ispita.
+3. **Završna provjera:** druga sesija gleda svaki zadatak uz stranicu knjižice i službeni ključ. Odjednom provjerava tekst, isticanja, prilog, ponude, polja za odgovor, odgovor i bodove, te snimke i zbroj bodova.
+4. **Ispravci** u jednom krugu, pa ponovni pregled samo popravljenih mjesta.
+
+Ispit je **gotov** kad ima sve priloge koje knjižica traži i kad završna provjera nema bitnih nalaza. Tablice i testovi sami to ne dokazuju. Za svaki ispit bilježe se vrijeme rada i broj nalaza. Sitnice koje ne mijenjaju sadržaj, npr. broj crta za pisanje, rješavaju se na kraju.
