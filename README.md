@@ -48,6 +48,8 @@ Najnovija je na vrhu. Nova odluka dobiva redak isti dan, a zamijenjena se označ
 
 | Datum | Odluka | Zamjenjuje |
 |---|---|---|
+| 27. 12. 2026. | Ispiti se dovršavaju jedan po jedan, prvo 2024.–2026. za sve predmete, a stariji poslije. Svaki ispit dobiva jednu završnu provjeru svih zadataka uz knjižicu. Rade četiri sesije: upis, crteži, provjera i skripte. Počinje se probom na tri ispita. [Pravila](docs/PRAVILA-SKRIPTE-I-ISPITI.md#ispit-po-ispit) | rad po vrsti posla kroz sve ispite 2020.–2026.; prvo precrtati sve crteže |
+| 27. 12. 2026. | Crtež koji ne uspije iz dva pokušaja privremeno ostaje izvorna slika i ide na popis za kasnije crtanje, da ne zadržava ispit. [Pravila](docs/PRAVILA-CRTEZA.md) | dopunjuje pravila crtanja |
 | 26. 12. 2026. | Karte ostaju cijele izvorne slike iz knjižice, zajedno s natpisima i legendom, na bijeloj podlozi i u tamnoj temi. Sitni natpisi čitaju se povećanjem na dodir. [Pravila](docs/PRAVILA-CRTEZA.md) | odluku istog dana da natpise na kartama crtamo mi |
 | 26. 12. 2026. | Kod karata podloga ostaje izvorna slika iz knjižice. Natpise, brojeve, strelice i legendu crtamo mi. [Pravila](docs/PRAVILA-CRTEZA.md) | precrtavanje karata u cijelosti; **zamijenjeno** odlukom iznad |
 | 26. 12. 2026. | Srpski iz ljetnog roka 2020. boduje se od 81 boda, uz napomenu da je službeni najveći broj 85 i da su četiri zadatka poništena. Iznimka vrijedi samo za taj ispit, jer službeno pravilo za taj slučaj ne postoji. | iznimka od pravila da zbroj mora biti jednak službenom |
