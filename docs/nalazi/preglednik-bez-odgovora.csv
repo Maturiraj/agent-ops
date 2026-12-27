@@ -1,0 +1,20 @@
+predmet,poglavlje,skupina,nalaz
+eng-niza,poglavlje-01,radi,"skripta ne prepoznaje vrstu zadatka; na klik reagira (kartice izvan .tabs; .sv-opt, .err-btn, .q-opt)"
+eng-niza,poglavlje-10,radi,"skripta ne prepoznaje vrstu zadatka; na klik reagira (.sv-opt, .wq-opt, .err-btn)"
+eng-visa,poglavlje-05,radi,"skripta ne prepoznaje vrstu zadatka; na klik reagira (kartice izvan .tabs; .err-btn, .q-opt)"
+eng-visa,poglavlje-09,KVAR,"kartica Vježbaj je prazna na 375 i 1280: njezin blok je ugniježđen u skrivenu karticu Strategija, pa učenik ne vidi nijedan zadatak"
+eng-visa,poglavlje-12,radi,skripta ne prepoznaje vrstu zadatka; na klik reagira (.mcc-opt)
+eng-visa,poglavlje-13,radi,skripta ne prepoznaje vrstu zadatka; na klik reagira (.cl-item)
+eng-visa,poglavlje-20,radi,"skripta ne prepoznaje vrstu zadatka; na klik reagira (.cm-item, .q-opt)"
+hrv,h29,radi,"nema kviza s odabirom: vježba pisanja (izbornik, polje za tekst, gumb); na klik reagira"
+hrv,h30,radi,"nema kviza s odabirom: vježba pisanja (izbornik, polje za tekst, gumb); na klik reagira"
+hrv,h31,radi,"nema kviza s odabirom: vježba pisanja (izbornik, polje za tekst, gumb); na klik reagira"
+hrv,h32,radi,"nema kviza s odabirom: vježba pisanja (izbornik, polje za tekst, gumb); na klik reagira"
+mat-niza,p00a,radi,"uvodno poglavlje; probni zadaci reagiraju, skripta ih ne prepoznaje"
+mat-niza,p00b,nema kviza,uvodno poglavlje s planerom
+mat-niza,p19,nema kviza,savjeti za ispit
+mat-visa,p00a,nema kviza,uvodno poglavlje (probni prikaz i česta pitanja)
+mat-visa,p00b,nema kviza,uvodno poglavlje (klizači i planer)
+mat-visa,p08,KVAR,kartica Vježbaj je prazna: isti uzrok kao eng-visa poglavlje-09 (nije bilo u prvom popisu)
+eng-visa,poglavlje-14,KVAR,"kviz grešaka (9 pitanja, kartica Greške i vježba): klik ne označi točno ni netočno, ne otvori objašnjenje i pitanje ostane zaključano; errAnswer ne nađe blok pitanja (null.querySelectorAll). Ostale kartice reagiraju"
+geo,g01,ovisi o prikazu,".sec-badge na 375: gost +13 px (+28 na 360, +68 na 320), prijavljeni prikaz 0 px na 375 i 360, +32 px na 320. Oba mjerenja su točna: okvir je gostu uži (339 od 375 px); prag skripte je 2 px"
