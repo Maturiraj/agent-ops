@@ -1,0 +1,5 @@
+Package {
+    name: "agent_ops"
+    version: "0.1.0"
+    entry: "agent_ops.main"
+}
